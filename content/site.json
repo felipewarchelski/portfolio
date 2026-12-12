@@ -1,0 +1,44 @@
+{
+  "nome": "Felipe Warchelski",
+  "cargo": "Filmmaker, editor e roteirista",
+  "intro": "Filmmaker, editor e roteirista. Conto histórias em vídeo, da ideia à edição.",
+  "cidade": "Brasil",
+  "fuso": "America/Sao_Paulo",
+  "email": "fewarchelski@gmail.com",
+  "instagram": "felipewar_",
+  "whatsapp": "",
+  "foto": {
+    "src": "media/eu/felipe",
+    "w": 1228,
+    "h": 1536,
+    "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBQCdASoYAB4APu1sq1EppaOiqAqpMB2JaQAAL/vybGEZ3BFL7FDHWBzfJmY613PnroAA/t6530SiKt4JCkCiC4Yf0cSmSf1bRc1hmU9sDedYd2xpNPO944HxRTzr0CHQgJRJU8rz5W8oYM+/h3HCjHWCuOa3lKamdpMmfakFc3zRKExIY7RN4zQmQeqGTr0PrlEaeSFb9IHRg0HLa/ztX10J4d+6nl7OYK6SRLrw8IcJiNDQfJgAAAA="
+  },
+  "bio": "Cuido do processo inteiro: da ideia e do roteiro à captação, edição, thumbnail e publicação.\n\nGosto de projetos em que o vídeo precisa fazer alguém parar de rolar a tela e de verdade sentir alguma coisa.",
+  "servicos": [
+    "Roteiro",
+    "Captação",
+    "Edição",
+    "Motion",
+    "Thumbnails",
+    "Estratégia de conteúdo"
+  ],
+  "processo": [
+    {
+      "titulo": "Conversa",
+      "texto": "Entendo a marca, o público e o que o vídeo precisa resolver."
+    },
+    {
+      "titulo": "Roteiro",
+      "texto": "Defino o gancho, a história e o que cada cena precisa entregar."
+    },
+    {
+      "titulo": "Captação",
+      "texto": "Gravo pensando na edição: luz, som e os takes que contam a história."
+    },
+    {
+      "titulo": "Edição",
+      "texto": "Ritmo, trilha, cor e acabamento até o vídeo prender do começo ao fim."
+    }
+  ],
+  "destaque": "unstoppable"
+}

@@ -1,0 +1,35 @@
+{
+  "site": {
+    "cargo": "Editor y creador de contenido",
+    "cidade": "Brasil",
+    "intro": "Videos para YouTube y redes sociales. Del guion a la miniatura.",
+    "aviso": "Proyectos de ejemplo",
+    "bio": "Me encargo del video completo: tema y guion, grabación, edición, miniatura y publicación.\n\nTrabajo con canales y marcas que necesitan constancia, con videos que atrapan desde el gancho hasta el final y contenido pensado para el algoritmo de cada red.",
+    "servicos": [
+      "Guion",
+      "Grabación",
+      "Edición",
+      "Miniaturas",
+      "Reels y Shorts",
+      "Estrategia de contenido"
+    ],
+    "processo": [
+      {
+        "titulo": "Tema",
+        "texto": "Entiendo el canal y el público y elijo los temas con más chance de funcionar."
+      },
+      {
+        "titulo": "Guion",
+        "texto": "Un gancho fuerte en los primeros segundos y una estructura que sostiene la retención."
+      },
+      {
+        "titulo": "Grabación y edición",
+        "texto": "Ritmo, cortes, motion y sonido pensados para cada formato."
+      },
+      {
+        "titulo": "Miniatura y publicación",
+        "texto": "Miniatura, título y programación para que el video llegue a quien importa."
+      }
+    ]
+  }
+}

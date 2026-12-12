@@ -1,0 +1,35 @@
+{
+  "site": {
+    "cargo": "Editor and content creator",
+    "cidade": "Brazil",
+    "intro": "Videos for YouTube and social media. From script to thumbnail.",
+    "aviso": "Sample projects",
+    "bio": "I handle the whole video: topic and script, shooting, editing, thumbnail and publishing.\n\nI work with channels and brands that need consistency, with videos that hold attention from the hook to the end and content built for each platform's algorithm.",
+    "servicos": [
+      "Scriptwriting",
+      "Shooting",
+      "Editing",
+      "Thumbnails",
+      "Reels and Shorts",
+      "Content strategy"
+    ],
+    "processo": [
+      {
+        "titulo": "Topic",
+        "texto": "I get to know the channel and the audience and pick the topics most likely to perform."
+      },
+      {
+        "titulo": "Script",
+        "texto": "A strong hook in the first seconds and a structure that holds retention."
+      },
+      {
+        "titulo": "Shooting and editing",
+        "texto": "Pacing, cuts, motion and sound designed for each format."
+      },
+      {
+        "titulo": "Thumb and publishing",
+        "texto": "Thumbnail, title and scheduling so the video reaches the right people."
+      }
+    ]
+  }
+}

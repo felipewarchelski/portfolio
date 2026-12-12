@@ -1,0 +1,472 @@
+{
+  "site": {
+    "cargo": "Filmmaker, editor y guionista",
+    "cidade": "Brasil",
+    "bio": "Me encargo de todo el proceso: desde la idea y el guion hasta la grabación, la edición, la miniatura y la publicación.\n\nMe gustan los proyectos en los que el video tiene que hacer que alguien deje de deslizar y de verdad sienta algo.",
+    "servicos": [
+      "Guion",
+      "Grabación",
+      "Edición",
+      "Motion",
+      "Miniaturas",
+      "Estrategia de contenido"
+    ],
+    "processo": [
+      {
+        "titulo": "Conversación",
+        "texto": "Entiendo la marca, el público y lo que el video necesita resolver."
+      },
+      {
+        "titulo": "Guion",
+        "texto": "Defino el gancho, la historia y lo que cada escena tiene que entregar."
+      },
+      {
+        "titulo": "Grabación",
+        "texto": "Grabo pensando en la edición: luz, sonido y las tomas que cuentan la historia."
+      },
+      {
+        "titulo": "Edición",
+        "texto": "Ritmo, música, color y acabado hasta que el video atrape de principio a fin."
+      }
+    ],
+    "intro": "Filmmaker, editor y guionista. Cuento historias en video, de la idea a la edición."
+  },
+  "projetos": {
+    "unstoppable": {
+      "cliente": "Proyecto personal",
+      "categoria": "Cortometraje",
+      "funcoes": [
+        "Guion",
+        "Generación de escenas",
+        "Edición"
+      ],
+      "premios": [
+        {}
+      ],
+      "logline": "Un corredor en la línea de salida. Un pasado que no puede dejar atrás.",
+      "resumo": "En la línea de salida de la carrera más importante de su vida, Curtis cierra los ojos y vuelve a su infancia en Brooklyn: su hermano menor, Terrell, los cuidados de la abuela y la decisión que lo cambió todo. Una película sobre la culpa, el perdón y correr cargando a quienes perdimos.",
+      "blocos": [
+        {
+          "titulo": "La idea",
+          "texto": "Todo empezó con una pregunta: ¿por qué empezó a correr?\n\nLa respuesta se convirtió en la película. Curtis entró en el crimen para ayudar a su familia y llevó a su hermano con él, y las carreras que hacían por diversión se volvieron una huida. Tras la pérdida, siguió corriendo porque era el único momento en que su mente se apagaba. La película trata del día en que esa carrera deja de ser huida: empieza a correr por su hermano."
+        },
+        {
+          "titulo": "La historia en frames",
+          "texto": "Todos los frames de abajo son de la película final. En cursiva, la narración de cada momento.",
+          "cenas": [
+            {
+              "titulo": "La salida",
+              "texto": "La película abre en la pista. Curtis espera la salida de la carrera más importante de su vida, con la mano en el suelo y la presión apoderándose de él. Cierra los ojos y vuelve el recuerdo.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Brooklyn",
+              "texto": "Una secuencia rápida presenta el Brooklyn de su infancia: la boca de incendio abierta, el básquet en la cancha, el tren elevado, la bicicleta, la calle desde arriba. Un lugar duro, pero lleno de vida.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La abuela",
+              "texto": "La abuela cocinando, notando la cámara y sonriendo con timidez, después en la ventana. Es el lugar seguro de los dos hermanos.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Los hermanos",
+              "texto": "Curtis y Terrell corriendo por la calle, Terrell con las viejas gafas que lo hacían sentirse invencible. Por unos segundos, nada pesa.",
+              "frames": [
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Lo que quedó",
+              "texto": "Pantalla negra. Un portarretratos de la abuela con los dos chicos. Y Curtis, ya adulto, encorvado sobre la mesa: la película muestra el peso antes de contar lo que pasó.",
+              "frames": [
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Las decisiones",
+              "texto": "Curtis toma el camino equivocado y lleva a su hermano con él. La cabina telefónica, la bicicleta de noche, la carrera en la oscuridad. La rueda en el suelo y los pájaros alzando el vuelo cuentan la pérdida sin necesidad de mostrarla.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La conversación",
+              "texto": "Años después, en la sala a oscuras, el recuerdo de la abuela: “I know you blame yourself. Lord knows I’ve blamed you too.” Y el pedido que lo cambia todo: “For him, sweetheart. Bring him home.”",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Vuelve el color",
+              "texto": "Por primera vez la película toma color: el recuerdo de los dos hermanos sonriendo y Curtis poniéndose las gafas Oakley de su hermano bajo la luz dorada de la pista. Ahora corre por él.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {},
+        {
+          "titulo": "Personajes",
+          "cenas": [
+            {
+              "titulo": "El corredor",
+              "texto": "El hermano mayor. Asume responsabilidades demasiado pronto, elige el camino equivocado intentando proteger a su familia y pasa años cargando la culpa.",
+              "frames": [
+                {}
+              ]
+            },
+            {
+              "titulo": "El hermano menor",
+              "texto": "El menor, con las viejas gafas que lo hacían sentirse invencible. Confiaba completamente en su hermano.",
+              "frames": [
+                {}
+              ]
+            },
+            {
+              "rotulo": "Abuela",
+              "titulo": "La abuela",
+              "texto": "El refugio de los dos, y la voz que hace que Curtis deje de huir.",
+              "frames": [
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "comentario": "Es uno de los trabajos de los que más orgulloso estoy de haber sido parte. Transmite mucho sentimiento en tan poco tiempo, y me alegra mucho el nivel artístico que alcanzó."
+    },
+    "live-drop-the-fear": {
+      "categoria": "Detrás de cámaras de campaña",
+      "funcoes": [
+        "Edición",
+        "Color"
+      ],
+      "resumo": "Detrás de cámaras de la campaña de Drop the Fear, la colección de LIVE! con Medina. Una película vertical que muestra el set, la playa y los retratos, mientras la marca cuenta de dónde viene la colección.",
+      "blocos": [
+        {
+          "titulo": "La colección",
+          "texto": "Drop the Fear parte de dos símbolos. El primero es la M inspirada en el movimiento de la ola: la primera forma de la M en el alfabeto, que viene de los fenicios y significa ola, movimiento y evolución. El segundo es el seigaiha, el patrón japonés de escamas en forma de ola, ligado a la fortuna y la protección. Juntos conectan la colección con la historia de vida de Medina."
+        },
+        {
+          "texto": "Drop the fear. Deja los miedos de lado y vamos."
+        },
+        {
+          "titulo": "La película en frames",
+          "cenas": [
+            {
+              "titulo": "Los símbolos",
+              "texto": "La película abre en los detalles: la prenda en la percha, la M naranja y el patrón seigaiha.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "El set",
+              "texto": "Monitor, cámara, equipo. El detrás de cámaras no esconde la producción, la muestra como parte de la historia.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La playa",
+              "texto": "En la playa el ritmo baja: luz fría y azulada, mar, tabla y pies en la arena.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Los retratos",
+              "texto": "Entre toma y toma, los retratos de Medina vistiendo la colección.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Edición y color",
+          "texto": "Monté la película intercalando la explicación de la colección con el día de rodaje, e hice el color: tonos fríos y azulados en la playa, más cálidos en los interiores."
+        }
+      ]
+    },
+    "live-tenis": {
+      "categoria": "Detrás de cámaras de campaña",
+      "funcoes": [
+        "Edición",
+        "Color"
+      ],
+      "resumo": "Detrás de cámaras de la campaña de tenis y running de LIVE!: cancha de polvo de ladrillo, cancha rápida y pista de atletismo, con atletas y modelos vistiendo las nuevas prendas.",
+      "blocos": [
+        {
+          "texto": "El entrenamiento enseña todos los días a nunca rendirse y siempre querer mejorar."
+        },
+        {
+          "titulo": "La película en frames",
+          "cenas": [
+            {
+              "titulo": "La arena",
+              "texto": "La apertura presenta el lugar: la tribuna vacía, la pelota, el rostro concentrado antes del juego.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "El polvo de ladrillo",
+              "texto": "El naranja del polvo de ladrillo domina la película. En la voz, una atleta cuenta cómo llevó a su hermano menor al tenis y cómo el entrenamiento se volvió rutina.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La pista",
+              "texto": "El running entra en el azul de la pista de atletismo, cambiando la paleta y el ritmo.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Los retratos",
+              "texto": "Retratos y detalles de producto cierran la película.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "titulo": "Segundo Saque"
+    },
+    "mboom-raro": {
+      "titulo": "El Raro",
+      "categoria": "Webserie de lanzamiento",
+      "funcoes": [
+        "Edición"
+      ],
+      "resumo": "Una webserie de cuatro spoilers para anunciar el Raro, el gloss de MBOOM que reúne todos los colores en uno. Flávia y Liz Macedo llevan la historia, desde la primera llamada hasta los preparativos de la fiesta de lanzamiento.",
+      "blocos": [
+        {
+          "titulo": "Los spoilers",
+          "cenas": [
+            {
+              "titulo": "La llamada",
+              "texto": "Flávia llama a Liz en medio del trabajo: la primera edición de la Secret Boom Box se termina, pero ella ya sabe lo que viene después.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "El descubrimiento",
+              "texto": "Liz llega para ver la novedad. La cámara se queda en su reacción, sin mostrar el producto.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "¿En mi fiesta?",
+              "texto": "Las dos deciden contar la novedad en la fiesta de Liz.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Los preparativos",
+              "texto": "La invitación, los croquis con un look para cada color y el tema de la fiesta: tecnología, brillo, todo plateado.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "La edición",
+          "texto": "Cada spoiler termina en un gancho, con el “Continua…” y la cuenta regresiva para la fiesta, para que el público vuelva al día siguiente. El producto solo aparece de reojo: la reacción de Liz es la que cuenta la novedad."
+        },
+        {
+          "titulo": "Mira los 4 spoilers",
+          "itens": [
+            {
+              "titulo": "La llamada"
+            },
+            {
+              "titulo": "El descubrimiento"
+            },
+            {
+              "titulo": "¿En mi fiesta?"
+            },
+            {
+              "titulo": "Los preparativos"
+            }
+          ]
+        }
+      ]
+    },
+    "alanis-jantar": {
+      "titulo": "Noche Alanis",
+      "categoria": "Cobertura de evento",
+      "funcoes": [
+        "Edición"
+      ],
+      "resumo": "La cena de lanzamiento de Alanis Brand, contada en 32 segundos. Recibí el material grabado en el evento y monté una película vertical rápida, con muchas cosas pasando a la vez: invitadas, la mesa, la barra, los platos y el brindis.",
+      "blocos": [
+        {
+          "titulo": "La película en frames",
+          "cenas": [
+            {
+              "titulo": "La llegada",
+              "texto": "La película abre en las lámparas y el menú, y enseguida presenta a las invitadas.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La mesa",
+              "texto": "Planos abiertos de la mesa larga y del salón, intercalados con el discurso de bienvenida.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "La barra y la cocina",
+              "texto": "Tragos preparándose, platos montados, detalles de comida. Son estos cortes cortos los que marcan el ritmo de la película.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "El brindis",
+              "texto": "El final llega con las copas en alto, cerrando la noche.",
+              "frames": [
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "La edición",
+          "texto": "No hice la grabación: mi trabajo fue convertir el material del evento en 32 segundos. El montaje alterna planos abiertos y detalles en cortes rápidos, para que quien mira sienta que estuvo allí."
+        },
+        {
+          "titulo": "Los looks",
+          "texto": "En el mismo evento, un segundo video presenta a las invitadas y los looks de la marca, una por una.",
+          "cenas": [
+            {
+              "titulo": "Desfile de invitadas",
+              "texto": "Cada invitada con su look, en el mismo encuadre, con la ciudad de noche de fondo.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Mira los looks",
+          "itens": [
+            {
+              "titulo": "Los looks"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

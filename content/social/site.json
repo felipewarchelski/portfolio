@@ -1,0 +1,44 @@
+{
+  "nome": "Felipe Warchelski",
+  "cargo": "Editor e criador de conteúdo",
+  "cidade": "Brasil",
+  "fuso": "America/Sao_Paulo",
+  "email": "fewarchelski@gmail.com",
+  "instagram": "felipewar_",
+  "whatsapp": "",
+  "foto": {
+    "src": "media/eu/felipe",
+    "w": 1228,
+    "h": 1536,
+    "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBQCdASoYAB4APu1sq1EppaOiqAqpMB2JaQAAL/vybGEZ3BFL7FDHWBzfJmY613PnroAA/t6530SiKt4JCkCiC4Yf0cSmSf1bRc1hmU9sDedYd2xpNPO944HxRTzr0CHQgJRJU8rz5W8oYM+/h3HCjHWCuOa3lKamdpMmfakFc3zRKExIY7RN4zQmQeqGTr0PrlEaeSFb9IHRg0HLa/ztX10J4d+6nl7OYK6SRLrw8IcJiNDQfJgAAAA="
+  },
+  "intro": "Vídeos para YouTube e redes sociais. Do roteiro à thumbnail.",
+  "aviso": "Projetos de exemplo — troque pelos seus em content/social/projetos.json",
+  "bio": "Eu cuido do vídeo inteiro: pauta e roteiro, gravação, edição, thumbnail e publicação.\n\nTrabalho com canais e marcas que precisam de constância, com vídeos que prendem do gancho até o fim e conteúdo que funciona no algoritmo de cada rede.",
+  "servicos": [
+    "Roteiro",
+    "Gravação",
+    "Edição",
+    "Thumbnails",
+    "Reels e Shorts",
+    "Estratégia de conteúdo"
+  ],
+  "processo": [
+    {
+      "titulo": "Pauta",
+      "texto": "Entendo o canal e o público e escolho os temas com mais chance de performar."
+    },
+    {
+      "titulo": "Roteiro",
+      "texto": "Gancho forte nos primeiros segundos e uma estrutura que segura a retenção."
+    },
+    {
+      "titulo": "Gravação e edição",
+      "texto": "Ritmo, cortes, motion e som pensados para cada formato."
+    },
+    {
+      "titulo": "Thumb e publicação",
+      "texto": "Thumbnail, título e agendamento para o vídeo chegar em quem importa."
+    }
+  ]
+}

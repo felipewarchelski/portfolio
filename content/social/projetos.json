@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "youtube-exemplo",
+    "titulo": "Canal no YouTube",
+    "cliente": "Cliente exemplo",
+    "categoria": "Vídeo longo",
+    "data": "2026",
+    "funcoes": [
+      "Roteiro",
+      "Edição",
+      "Thumbnail"
+    ],
+    "cor": "#3a2a1a",
+    "resumo": "Espaço para um vídeo longo de YouTube: o link do vídeo, as thumbs e o que você fez."
+  },
+  {
+    "slug": "reels-exemplo",
+    "titulo": "Reels e Shorts",
+    "cliente": "Cliente exemplo",
+    "categoria": "Vertical",
+    "data": "2026",
+    "funcoes": [
+      "Gravação",
+      "Edição"
+    ],
+    "cor": "#1a2a3a",
+    "resumo": "Espaço para uma série de vídeos verticais."
+  },
+  {
+    "slug": "thumbs-exemplo",
+    "titulo": "Thumbnails",
+    "cliente": "Cliente exemplo",
+    "categoria": "Design",
+    "data": "2026",
+    "funcoes": [
+      "Thumbnail"
+    ],
+    "cor": "#2a1a2a",
+    "resumo": "Espaço para uma grade com as thumbs que você criou."
+  }
+]

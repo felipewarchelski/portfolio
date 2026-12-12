@@ -1,0 +1,472 @@
+{
+  "site": {
+    "cargo": "Filmmaker, editor and screenwriter",
+    "cidade": "Brazil",
+    "bio": "I handle the whole process: from the idea and the script to shooting, editing, thumbnail and publishing.\n\nI love projects where the video has to make someone stop scrolling and actually feel something.",
+    "servicos": [
+      "Scriptwriting",
+      "Shooting",
+      "Editing",
+      "Motion",
+      "Thumbnails",
+      "Content strategy"
+    ],
+    "processo": [
+      {
+        "titulo": "Conversation",
+        "texto": "I get to know the brand, the audience and what the video needs to solve."
+      },
+      {
+        "titulo": "Script",
+        "texto": "I define the hook, the story and what each scene has to deliver."
+      },
+      {
+        "titulo": "Shooting",
+        "texto": "I shoot with the edit in mind: light, sound and the takes that tell the story."
+      },
+      {
+        "titulo": "Editing",
+        "texto": "Pacing, music, color and finishing until the video holds you from start to end."
+      }
+    ],
+    "intro": "Filmmaker, editor and screenwriter. I tell stories through video, from idea to edit."
+  },
+  "projetos": {
+    "unstoppable": {
+      "cliente": "Personal project",
+      "categoria": "Short film",
+      "funcoes": [
+        "Script",
+        "Scene generation",
+        "Editing"
+      ],
+      "premios": [
+        {}
+      ],
+      "logline": "A runner at the starting line. A past he can't leave behind.",
+      "resumo": "At the starting line of the most important race of his life, Curtis closes his eyes and goes back to his Brooklyn childhood: his little brother Terrell, his grandmother's care, and the choice that changed everything. A film about guilt, forgiveness, and running while carrying the people we've lost.",
+      "blocos": [
+        {
+          "titulo": "The idea",
+          "texto": "It all started with a question: why did he start running?\n\nThe answer became the film. Curtis got into crime to help his family and brought his brother along, and the races the two of them ran for fun turned into running away. After the loss, he kept running because it was the only time his mind went quiet. The film is about the day that running stops being an escape: he starts running for his brother."
+        },
+        {
+          "titulo": "The story in frames",
+          "texto": "Every frame below is from the final film. In italics, the narration of each moment.",
+          "cenas": [
+            {
+              "titulo": "The starting line",
+              "texto": "The film opens on the track. Curtis waits for the start of the most important race of his life, hand on the ground, the pressure taking over. He closes his eyes, and the memory comes back.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Brooklyn",
+              "texto": "A quick sequence introduces the Brooklyn of his childhood: the open hydrant, basketball on the court, the elevated train, the bike, the street from above. A tough place, but full of life.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Grandma",
+              "texto": "Grandma cooking, noticing the camera and giving a shy smile, then at the window. She is the brothers' safe place.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The brothers",
+              "texto": "Curtis and Terrell running down the street, Terrell in the old glasses that made him feel invincible. For a few seconds, nothing weighs anything.",
+              "frames": [
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "What was left",
+              "texto": "Black screen. A framed photo of grandma with the two boys. And Curtis, grown up, slumped over the table: the film shows the weight before telling what happened.",
+              "frames": [
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The choices",
+              "texto": "Curtis takes the wrong path and brings his brother along. The payphone, the bike at night, the run through the dark. The wheel on the ground and the birds taking off tell the loss without having to show it.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The conversation",
+              "texto": "Years later, in a dark living room, the memory of his grandmother: “I know you blame yourself. Lord knows I’ve blamed you too.” And the request that changes everything: “For him, sweetheart. Bring him home.”",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "Color comes back",
+              "texto": "For the first time the film turns to color: the memory of the two brothers smiling, and Curtis putting on his brother's Oakley glasses in the golden light of the track. Now he runs for him.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {},
+        {
+          "titulo": "Characters",
+          "cenas": [
+            {
+              "titulo": "The runner",
+              "texto": "The older brother. He takes on responsibilities far too early, chooses the wrong path trying to protect his family, and spends years carrying the guilt.",
+              "frames": [
+                {}
+              ]
+            },
+            {
+              "titulo": "The younger brother",
+              "texto": "The youngest, with the old glasses that made him feel invincible. He trusted his brother completely.",
+              "frames": [
+                {}
+              ]
+            },
+            {
+              "rotulo": "Grandma",
+              "titulo": "Grandma",
+              "texto": "The boys' safe place, and the voice that makes Curtis stop running away.",
+              "frames": [
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "comentario": "It's one of the projects I'm proudest to have been part of. It carries so much feeling in such a short time, and I'm really happy with the artistic level it reached."
+    },
+    "live-drop-the-fear": {
+      "categoria": "Campaign behind the scenes",
+      "funcoes": [
+        "Editing",
+        "Color grading"
+      ],
+      "resumo": "Behind the scenes of the Drop the Fear campaign, LIVE!'s collection with Medina. A vertical film showing the set, the beach and the portraits, while the brand explains where the collection comes from.",
+      "blocos": [
+        {
+          "titulo": "The collection",
+          "texto": "Drop the Fear starts from two symbols. The first is the M inspired by the movement of a wave: the first shape the M took in the alphabet, coming from the Phoenicians and meaning wave, movement and evolution. The second is seigaiha, the Japanese pattern of wave-shaped scales, tied to fortune and protection. Together they connect the collection to Medina's life story."
+        },
+        {
+          "texto": "Drop the fear. Leave your fears behind and let's go."
+        },
+        {
+          "titulo": "The film in frames",
+          "cenas": [
+            {
+              "titulo": "The symbols",
+              "texto": "The film opens on the details: the piece on the hanger, the orange M and the seigaiha pattern.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The set",
+              "texto": "Monitor, camera, crew. The behind the scenes doesn't hide the production, it shows it as part of the story.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The beach",
+              "texto": "At the beach the pace slows down: cool, bluish light, sea, board and feet in the sand.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The portraits",
+              "texto": "Between takes, the portraits of Medina wearing the collection.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Editing and color",
+          "texto": "I cut the film weaving the talk about the collection into the day on set, and graded it: cool, bluish tones at the beach, warmer ones indoors."
+        }
+      ]
+    },
+    "live-tenis": {
+      "categoria": "Campaign behind the scenes",
+      "funcoes": [
+        "Editing",
+        "Color grading"
+      ],
+      "resumo": "Behind the scenes of LIVE!'s tennis and running campaign: clay court, hard court and running track, with athletes and models wearing the new pieces.",
+      "blocos": [
+        {
+          "texto": "Training teaches you every day to never give up and always want to get better."
+        },
+        {
+          "titulo": "The film in frames",
+          "cenas": [
+            {
+              "titulo": "The arena",
+              "texto": "The opening introduces the place: empty stands, the ball, a focused face before the game.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The clay",
+              "texto": "The orange of the clay dominates the film. In voiceover, an athlete tells how she got her younger brother into tennis and how training became routine.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The track",
+              "texto": "Running comes in on the blue of the track, shifting the palette and the pace.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The portraits",
+              "texto": "Portraits and product details close the film.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "titulo": "Second Serve"
+    },
+    "mboom-raro": {
+      "titulo": "The Rare One",
+      "categoria": "Launch web series",
+      "funcoes": [
+        "Editing"
+      ],
+      "resumo": "A four-episode spoiler web series announcing the Rare One, MBOOM's gloss that brings every color together in one. Flávia and Liz Macedo lead the story, from the first phone call to the preparations for the launch party.",
+      "blocos": [
+        {
+          "titulo": "The spoilers",
+          "cenas": [
+            {
+              "titulo": "The call",
+              "texto": "Flávia calls Liz in the middle of work: the first edition of the Secret Boom Box is ending, but she already knows what comes next.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The discovery",
+              "texto": "Liz arrives to see what's new. The camera stays on her reaction, without showing the product.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "At my party?",
+              "texto": "The two decide to reveal the news at Liz's party.",
+              "frames": [
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The preparations",
+              "texto": "The invitation, the sketches with one look for each color, and the party theme: technology, shine, all silver.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "The edit",
+          "texto": "Each spoiler ends on a hook, with “Continua…” and the countdown to the party, to bring the audience back the next day. The product only shows up in glimpses: Liz's reaction is what tells the news."
+        },
+        {
+          "titulo": "Watch the 4 spoilers",
+          "itens": [
+            {
+              "titulo": "The call"
+            },
+            {
+              "titulo": "The discovery"
+            },
+            {
+              "titulo": "At my party?"
+            },
+            {
+              "titulo": "The preparations"
+            }
+          ]
+        }
+      ]
+    },
+    "alanis-jantar": {
+      "titulo": "Alanis Night",
+      "categoria": "Event coverage",
+      "funcoes": [
+        "Editing"
+      ],
+      "resumo": "Alanis Brand's launch dinner, told in 32 seconds. I received the footage shot at the event and cut a fast vertical film with a lot happening at once: guests, the table, the bar, the dishes and the toast.",
+      "blocos": [
+        {
+          "titulo": "The film in frames",
+          "cenas": [
+            {
+              "titulo": "Arrival",
+              "texto": "The film opens on the chandeliers and the menu, then quickly introduces the guests.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The table",
+              "texto": "Wide shots of the long table and the room, cut with the welcome speech.",
+              "frames": [
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The bar and the kitchen",
+              "texto": "Drinks being made, plates being finished, food details. These short cuts set the film's pace.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            },
+            {
+              "titulo": "The toast",
+              "texto": "It ends with glasses raised, closing the night.",
+              "frames": [
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "The edit",
+          "texto": "I didn't shoot it: my job was turning the event footage into 32 seconds. The cut alternates wide shots and details in quick cuts, so viewers feel like they were there."
+        },
+        {
+          "titulo": "The looks",
+          "texto": "At the same event, a second video introduces the guests and the brand's looks, one by one.",
+          "cenas": [
+            {
+              "titulo": "The guests' lineup",
+              "texto": "Each guest in her look, in the same framing, with the city at night behind.",
+              "frames": [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Watch the looks",
+          "itens": [
+            {
+              "titulo": "The looks"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
