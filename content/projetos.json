@@ -367,22 +367,10 @@
             "texto": "O filme começa pelos detalhes, porque é neles que a coleção se explica: o M, o seigaiha, a peça no cabide. Quem assiste entende a ideia antes de ver o Medina.",
             "frames": [
               {
-                "src": "media/live-drop-the-fear/camiseta",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASoYACsAPuFipU2opiOiNVv4ARAcCWcAy+Af29OhONKWQ3cTRKTCTfGfdnBOtAAA/nGvVOPQb+RHO3QRJEYRrj8FPY9CyKxmzjCRTPLihgN0lLDZaxoVZI8Bu4gssHHqQSvHK8ivjgr7yMrLCTdxg66CRqAmCvJcNWMmWMxmggc3bOr6kPrK0oj7kwvLDJbMwCbx86qdQNuAAA=="
-              },
-              {
                 "src": "media/live-drop-the-fear/logo",
                 "w": 1080,
                 "h": 1920,
                 "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoYACsAPuFipU2opiOiNVv4ARAcCUAZEwQr9EE3eNp1uoZv6gFjqIvTbAAA/vKW+uViTx0sRaZ5WsLwK2cSYCcIqSfGoyW5xw3NOYnIEpBFkZHe6Is74ngcVcSxnEGbjDUflqkZrljwOPD1bpgxy+kFONaz4A5NkgFTxtKCOw7DkAAA"
-              },
-              {
-                "src": "media/live-drop-the-fear/seigaiha",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwBACdASoYACsAPu1sqlAppiOiqrgMATAdiWcAyYgmm4CvkCs0CDsUscgjCAD+8P9c90u+af5dMVMM65CpJgZ8K10PHF+hULmdNS0vydxWvAAA"
               }
             ]
           },
@@ -397,12 +385,6 @@
                 "lqip": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAABQBwCdASoYACsAPu10slQppqSjJWgBMB2JQBWHKCp8HzYngVqD5OtRKgp+8J9rNkZd9aRss3vkyohZXs6bgBz3M0gAAP7x1DnkjR5xkeXbrYeDZRopnoDAs6cCiZCzry9jNz/Bi8wlp3zLAm0P20igSLFFnZ710cUgqGXCBVGugoD/qTmnpYO+rAViWE5tJOTwKcUibEEd1rO50MFRpdJ4BuWB2lI2p0E/NgZqQghu38NZcEIda/gy4O1Cq94Zs3hWLdaeLhqQoFywYXIO9OKYiaNOmcFpsmLo+PCa8PWNZC9AXz27khZVnpguQoNO1br7o58NOENB6AAA"
               },
               {
-                "src": "media/live-drop-the-fear/praia-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBgCdASoYACsAPu1iqU2ppaQiMBVdUTAdiWMAtvvHxIeO0sh4IaD9Dr+aYTGwFsqn97hsqBX/oUtqs1iVoAD+5xq4FLFnhYFIjC0dyrEq4BlS+qG613VK97BpmUrIqx2UMRuPQvr9zWgwKaCHutIcUsT1xmXRdlYGq4RFhGOehy8C9AEYK3wyIEyCDdK7Gh8cdokp+hp2HVqgLSq8Euk6Pjkps74ZA7/qfcuRMpbYwcGmfe0mO1N7UsDJAAAA"
-              },
-              {
                 "src": "media/live-drop-the-fear/praia-3",
                 "w": 1080,
                 "h": 1920,
@@ -415,6 +397,29 @@
                 "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYACsAPu1krU+ppSQiKrgMATAdiWUAy6QLkpyadGx1sAwQPBfyvh+Sy7XUAAD+7qF9nPWcWMS6hnnck+lwDKZaHhd/OWJxe/RXLKjITNSgvQ8iNa3chtktJ13fOQDsIwgxYIA93S+dcOi+HuYiZB7j9Z/lhrKJhV4GFia5myfentMKl7b4FJoNiAxm4AAA"
               }
             ]
+          }
+        ]
+      },
+      {
+        "tipo": "takes",
+        "itens": [
+          {
+            "src": "media/live-drop-the-fear/set-2",
+            "w": 1080,
+            "h": 1920,
+            "forma": "m"
+          },
+          {
+            "src": "media/live-drop-the-fear/set-3",
+            "w": 1080,
+            "h": 1920,
+            "forma": "m"
+          },
+          {
+            "src": "media/live-drop-the-fear/retrato-4",
+            "w": 1080,
+            "h": 1920,
+            "forma": "p"
           }
         ]
       },
@@ -457,10 +462,10 @@
         "tipo": "takes",
         "itens": [
           {
-            "src": "media/live-tenis/saibro-3",
+            "src": "media/live-tenis/saibro-2",
             "w": 1080,
             "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAAAwBwCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTM0RyBAATix3ZqBaX6jbyWrIhOzO7ijTRRJpdqEAx1gl/z0J+AA/qJzYJ4f1usDDQ9DsvccYgZ1edaKICF/+iq5Xnd9f/+yCxLdTTiJV57ZvBDjcJ7/7EfBhOMNJ3skQoaXM3rtXsfbxWYHlLWh8xUnwHMsi7cJglkpbU56H/QsgAHilqGGt6E4m3WYFULj3rRqmk/5MYarsfyK/ip4mfGlK3A2pI1H0Fa1PTd/m/pouActTlMwR9OYRtFQoo068i6OjUWeo4Ca3bnB33Kpzr9E9xsjA6wZyoXFa+I+vkPEwK1T8olUCLdUdpCf8AyqHEjdqjXrGzLMYrfc3S9m740g9dQAAA==",
+            "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAADwBgCdASoYACsAPu1krU2ppaSiKqwBMB2JZACuT7M4SnVAT6fYvV4z3LoERnf4nUyZaUM7qtserBZNJf04+irgAP4hmymwPf/+/WLvM/W8UyECTdINMF4C24D+ycabkysQbo6iCe/cCsbsgvq1Ut4XVCptsdksuQ20+a75yTXlDie0V885AE90aDoNHlnavctZ7e52bShV/nwOOjs1TAdCtPMHzNokj+TAHjxFHz7h50P3FMIVBmJL74+xm3uuLnB9afGrxZtC7imW3oSL2VZnyAf1KXmMrT5OBBiMqTwOzVQhT36OKFzHmZjp2QWj8i+gEqWRPJaxmynZLtf2cf9WOcepXOQyJ8+nXI9AAMkkYlwglGlBBxgL0guAjlsTwDjU5xzrh5gvR6xylAA=",
             "forma": "t"
           },
           {
@@ -478,76 +483,6 @@
             "forma": "s"
           },
           {
-            "src": "media/live-tenis/perfil",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACwBgCdASoYACsAPu1gqU2ppSOiMBVdUTAdiWYAnTLyASQ/Vc3ESEfNvEqs5cRjwu9q2mxRcpde6URZ+eKaAAD+W8WsSJG1H6eRHlAlezlT1DCO1Is1uLPSDZr8NJCIR6rr6CuacWUNkDeClsEqoSoEr2flYGd3Dag7qBSo7a+sHaw5vauAvheGQ0Wd62kynDCyQhEmg6zwAVziArMrC5OQplgiPOcZM2WkE7uLwkGP+hqCCnRohtgYHfbCnfrx7Jo/BmyZAfOn+vx2kxssBw3Pv3l3zApXUP4y7drpmdXATUzpmFFmP3Bp4mNTAAAA",
-            "forma": "s"
-          },
-          {
-            "src": "media/live-tenis/saibro-1",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAADQBwCdASoYACsAPu1uqk+ppqOiKrgMATAdiWQArDNig4Utj7pHsNVSIMZeMFoFACW7qWzRwaHn66jbr2H805JcbSAQLOYy2AD+2aUCrB7Ixi69r9/Wd9T77B6cMjh4aByzgOKgQdPnvq9d+WUTvy4YKklp1cd1USJE5edp+tCm4q5Ee7sSCHn0VKkzx4BiRnuKzcZ+bgyLbHgXDpDwuJySDMe8to9tBPUKZXVx6uuMlpTRcEqbhehS9Ntd+J2dxR1nhBUiBjORDOH6ZLiBkBr0eB6IlBZUaEojPk1aeu4dCRke2FDocoWfXBadRDgmNBJ0cvAoqlML5xPlbjydvA+U42M+8Z9P/IMDmSpCf75mGeawxhGcfc8y08XoUiEJc4GrO+K/UrE5GvJ+tL/OFaCbXRc+YrlhXrKw/Ngx0wsgqygA",
-            "forma": "m"
-          },
-          {
-            "src": "media/live-tenis/saibro-2",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAADwBgCdASoYACsAPu1krU2ppaSiKqwBMB2JZACuT7M4SnVAT6fYvV4z3LoERnf4nUyZaUM7qtserBZNJf04+irgAP4hmymwPf/+/WLvM/W8UyECTdINMF4C24D+ycabkysQbo6iCe/cCsbsgvq1Ut4XVCptsdksuQ20+a75yTXlDie0V885AE90aDoNHlnavctZ7e52bShV/nwOOjs1TAdCtPMHzNokj+TAHjxFHz7h50P3FMIVBmJL74+xm3uuLnB9afGrxZtC7imW3oSL2VZnyAf1KXmMrT5OBBiMqTwOzVQhT36OKFzHmZjp2QWj8i+gEqWRPJaxmynZLtf2cf9WOcepXOQyJ8+nXI9AAMkkYlwglGlBBxgL0guAjlsTwDjU5xzrh5gvR6xylAA=",
-            "forma": "m"
-          },
-          {
-            "src": "media/live-tenis/quadra-1",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABwBgCdASoYACsAPu1iqE2ppaOiKq35MB2JQBWGcUA5QlkmsBjaPi+CWNTGTKwuriLHnkplLOLthBsSMAAA/InCrYA7LHuX4txDXclF93mr72zd/IjaCMAj8e/jSmucwSpIJuL8ENp1Cg1cujAh86EbbhcSDGGAWWEqDnEBcUjHAg2nVrLW9g7WrVgrKuOM476s3oc2jAyw7CrRuiPAWtdbfJhIG/ph41Auiq/vfgXgUogde/nA0BYA6agpLGZcOO6jspKTwWVVzAEL74x/tCxLJKJL0AY96CnObmxVlNdG1IeCdCaGKoCWpnsKJjuup2U/a7G3zkEegao1k/MoHRrylaYQAAAA",
-            "forma": "p"
-          },
-          {
-            "src": "media/live-tenis/saibro-4",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRigBAABXRUJQVlA4IBwBAADwBwCdASoYACsAPu1sqlAppiOiqrgMATAdiWgAvntPegwnynyS0TeFiIPauqpIyGg6I2KV32xv9R6Oiy5mR/rik4cHWif/Y+AA/iCL9A2vi5PvCAGaf1gpRetCEwoZzt4twLwEemdOGt/Thc85V+yc9W6kv3ZFciUuyOdHcBp25q9N13WWuiK+P3znYI75ugwK1x3uLDt7zWk5A6K9MAG2TMvk265MXw+XHqw5gdLmy4WIkJJrLh6ctalPYoMCQXOC83+BpqZONxF9hpUJbLF7TgzsfRO1E9JxhQUyfKFSfiT3mQq+0YTrUaiqT/nMv1NxEz9PCWREI/f0jVU9FRSByCjdgPvGNzn0kPaED5Ow3EF0e/P3nDIHNseAAA==",
-            "forma": "t"
-          },
-          {
-            "src": "media/live-tenis/saibro-5",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwBwCdASoYACsAPu1iqFAppSOisBVaqTAdiWoAnTlBUf5AkLUf8Coa/CU6bsuy96qJkaixYAqAWwzfJlzqA8mHEGAA/r3S1u7XTkdCOvIEXfFrUcvLl576tw709wVyc7pzjY45hSoxZom3GONGg7m3cC6QKEubHgQEcmNEpypaJnpMdCQv49T8Xk70gBJJ1GkTmdTxQvS0+aKH+aiRmlOiyzV/79bCNMa+A7tzebmVgiCaAXWLZuUjldehzXCJ7H7/KnfCYbj1Q3r/jy5KGmekOx7Ny+18hLq1WAzb+7+xnffa46VjRFNwdOirCpdWXwZNTCGCgytX6th8/l2TtDGt53pqgRgsW6X59o+AAAA=",
-            "forma": "t"
-          },
-          {
-            "src": "media/live-tenis/pista-1",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoYACsAPulipU2pJaOiNVgIASAdCWMAzfwSRG7GUEH1DtM9/zQL6zm24bXdcgF3wGirIqAA999PjSY8LKvgioABd6UAjeXT8DZ8v3OnqCpiAH9+JyR09kw3zfOK10I8VQFsJTIVL7Iw9vmfRJL5tcVeSjmE3IWsOHPyMsEDXNDv/U3fGyEezCrU/iAcx+GVTqBED/OEXzh896aqQ50sAKSUSC9RKd3vLUJvsOucuXYl84ldr2W5QAAA",
-            "forma": "t"
-          },
-          {
-            "src": "media/live-tenis/retrato",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBwCdASoYACsAPu1cp06ppKMiNVQMATAdiWYAvfFchU/+jLSaoXNsQ1DdUu/sUprse5o2/ejr2QstHFCQqkipfCAA/veyPCLDRQJns7C9TLCYXpkxYcjj55Ba3jWL5hc//fcYV0l3uhvRCEeC4hn4budILIIhzrLxIyGV2WzHfXC54RY7rQY2lV7WKsIkrj/3iIHA/E8G5M98PmeJWWWF6KbsBhQhQNIbdnCH+NPR/Q0Co3HqU+UeR4gtpz6Jix/0/lgQ6OtiTapQxzKav0RgvHFMAZLJEQSgHF9HwvO5tKB2zwAAAA==",
-            "forma": "t"
-          },
-          {
-            "src": "media/live-tenis/saibro-6",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABwBwCdASoYACsAPu1oqVAppaOiqqoBMB2JQBYj7Hh6V/ANDNSqt5VxXrkGriwGUX8ycmekMz3JA2fg/nEAdxTGrIiuAAD+C8PsNxi0+bfVnW5r4htsPJ8wA6LXS+bPPjccyO4yi6y88f07/sgQ8E6XRYtkOQdih/uUdphpG1k+CE/mww1IhaaXrn99u8U9YTUKFayYQUZNtumJ1YCk3Rtp+/h64NhTj+CApFlWExO9Q2Agfz2fz24xx/vIGi0HOjgEABYerLJgnd0GY2Y/Iffq5IomHwomLRgZq0WRd66uMNxfxMRkwAAA",
-            "forma": "w"
-          },
-          {
-            "src": "media/live-tenis/pista-2",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYACsAPuVipU2pLyOiNVgIAeAciUAWo25IOY3VJw1w8gTP+H4GPXEXL91yGAD9HGw8HnqD40VJuiKukBmfB6WLthJapLP/1dQmdfZePmh7p8AZR5a4Nf5ATtnjxJc6gBkRVUJBK/3j7L9+n7I3Ph30PPjmsA1F1uITMgthVpvxPC32A+vprTC0Zo1nMy75lM8H48nKoby1g4AA",
-            "forma": "s"
-          },
-          {
             "src": "media/live-tenis/tenis-pe",
             "w": 1080,
             "h": 1920,
@@ -555,10 +490,10 @@
             "forma": "s"
           },
           {
-            "src": "media/live-tenis/saibro-7",
+            "src": "media/live-tenis/saibro-5",
             "w": 1080,
             "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAABQBwCdASoYACsAPu1gp04ppSMiMBqqqTAdiWIArlWN1su/8vDs3CFXhwijjzmr4R0xNKmC/worzzsNWWwJKrxx0PMAAP6exi9XvLLYgkVQ5hDGfR6rgO9c0lQgaLTMmWzvHPXoiyJx6N9dhpumfoDYLjgDlkJMxSKxMdA7Ifob2Gips9hcCjJjuyNuS/8VPIvmH3gg4NZmtImIbsjtqIqD6gFnwY/ABJBaGl1odT+uMG86NWmUX72+mBsHgSgNGMKvuyMwKkbScHd5brm92P6TO/5jciTzp0DYPhI7job7SUhu7rnv1yETgBfVw1PLhbqrtkGNeF4eJkM6TuS1G4lUiMmrBmJCTyW+98o11upP85SeTXq05lpD4+PcxowwK3uO+zC0a1IHrgAA",
+            "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwBwCdASoYACsAPu1iqFAppSOisBVaqTAdiWoAnTlBUf5AkLUf8Coa/CU6bsuy96qJkaixYAqAWwzfJlzqA8mHEGAA/r3S1u7XTkdCOvIEXfFrUcvLl576tw709wVyc7pzjY45hSoxZom3GONGg7m3cC6QKEubHgQEcmNEpypaJnpMdCQv49T8Xk70gBJJ1GkTmdTxQvS0+aKH+aiRmlOiyzV/79bCNMa+A7tzebmVgiCaAXWLZuUjldehzXCJ7H7/KnfCYbj1Q3r/jy5KGmekOx7Ny+18hLq1WAzb+7+xnffa46VjRFNwdOirCpdWXwZNTCGCgytX6th8/l2TtDGt53pqgRgsW6X59o+AAAA=",
             "forma": "m"
           },
           {
@@ -569,24 +504,24 @@
             "forma": "m"
           },
           {
-            "src": "media/live-tenis/pista-3",
+            "src": "media/live-tenis/pista-1",
             "w": 1080,
             "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAACQCACdASoYACsAPu1mrk+ppSSiJWzJMB2JbACnQ9YT/Z7PTK2wUFvmliXduSjrMCv5p8AbCbSnT9/i6GjsuhHwJf6lUEfdAEk/EMARsAD+8Yid20t7ju11osgE00BXMCFy0wqtglrBZfjY5vuwp3/WmRch60+uMXuDNwNvwH7rDHPErX1fscKs2ZqC+8dM/5Uemie/Zj2ECMEVfXni4WFIV4FfhVxKZ9EVoZyDx9nPs/Z2Uy3YXstXNl38yhLs70NKecMOJjjYP9Gp6nRf2b/oTy26w+qgx3gR2w8yUikbuPsoY9TMd9ePszZBdpkae5jfJwT2Y831XUv2H0jzW0BniTKc0/aW77gbH0/trikdrsw1lS/cYGkSp6IIeZbssOqUcfew4SNyLEdN4wyXC1vSMpowrYbos58+bCpvSCrqB6aL/8iARolUm33hZhD2gXcGm4IOurI1Psg0bBSu6AAA",
+            "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoYACsAPulipU2pJaOiNVgIASAdCWMAzfwSRG7GUEH1DtM9/zQL6zm24bXdcgF3wGirIqAA999PjSY8LKvgioABd6UAjeXT8DZ8v3OnqCpiAH9+JyR09kw3zfOK10I8VQFsJTIVL7Iw9vmfRJL5tcVeSjmE3IWsOHPyMsEDXNDv/U3fGyEezCrU/iAcx+GVTqBED/OEXzh896aqQ50sAKSUSC9RKd3vLUJvsOucuXYl84ldr2W5QAAA",
             "forma": "p"
-          },
-          {
-            "src": "media/live-tenis/retrato-2",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADQBgCdASoYACsAPu1wrVKppiQipWsxMB2JQBb3Bc3VNCfBrjqHf/xgHd5Vx+ue0i/5+7Zv3w2TCls/AQtsXEAA/uRqm0oGWgwrbkeAZY9OWAM232TyMMonl1SeoddHcvCEXS7DCjkDwPcKD4RJf281oSpM+fZqigKXOvqbrU09/q6Y9CZXJoTLybAKKMw0cjlt/sEsrcBJ+bm80IdY2FjwvfOEs+UWavp0FNkgMNKELUDwVQqkendtg2mBX0PzaJkyZJr1ATmrBLKXAMSCsDPOJFxDcEq64yQu+vwp5Poss0SCh7rK9/t6hT+UM+FGakGKk9U1nDUnc5FolW0Dql40pahGpoAA",
-            "forma": "m"
           },
           {
             "src": "media/live-tenis/retrato-3",
             "w": 1080,
             "h": 1920,
             "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASoYACsAPu1gq02ppaQiMBqqqTAdiWcA0MwUP4tG/9OsgNbieNl5sYeQpBBAAAD+0T5szVXGNVCWtzfbkA7iqyM/dRio0AJPajUvl+2W6lATUJailJElpucfG1X/b1oYX4F84fBawiZg8AAA",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/pista-3",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAACQCACdASoYACsAPu1mrk+ppSSiJWzJMB2JbACnQ9YT/Z7PTK2wUFvmliXduSjrMCv5p8AbCbSnT9/i6GjsuhHwJf6lUEfdAEk/EMARsAD+8Yid20t7ju11osgE00BXMCFy0wqtglrBZfjY5vuwp3/WmRch60+uMXuDNwNvwH7rDHPErX1fscKs2ZqC+8dM/5Uemie/Zj2ECMEVfXni4WFIV4FfhVxKZ9EVoZyDx9nPs/Z2Uy3YXstXNl38yhLs70NKecMOJjjYP9Gp6nRf2b/oTy26w+qgx3gR2w8yUikbuPsoY9TMd9ePszZBdpkae5jfJwT2Y831XUv2H0jzW0BniTKc0/aW77gbH0/trikdrsw1lS/cYGkSp6IIeZbssOqUcfew4SNyLEdN4wyXC1vSMpowrYbos58+bCpvSCrqB6aL/8iARolUm33hZhD2gXcGm4IOurI1Psg0bBSu6AAA",
             "forma": "m"
           }
         ]
@@ -615,146 +550,28 @@
           {
             "titulo": "A ligação",
             "texto": "Flávia liga pra Liz no meio do trabalho: a primeira edição da Secret Boom Box vai acabar, mas ela já sabe o que vem depois.",
-            "frames": [
-              {
-                "src": "media/mboom-raro/s1-ligacao",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdAB0bLLjEefvslBoAAPyCcluGricylic1u3Fzd+PCWFYkfh1baUhO8AL47Orb584Zjc5eK3SN3QEP9B2zLhPlDiG6mu/aGing2XyxqLfZyN+7nSa8mf/BrzC50UBpCrNb42nMOXEfu8uew+p61++rl1nsAAA="
-              },
-              {
-                "src": "media/mboom-raro/s1-holografico",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCsACP8xmZym7QCdIBcM/AUAAD+6e4/6Xwhkspwn0ealSuk8yj+1n9eEqN5yS7fjQMgE3PzfFn0qosaTiFrEg/xtvrU2+KcjiOmum64KBYA2LsqR5Q7NAlg1BR5M8Fq4PDbNWiJeG7cxAzQrM9/DvTsDa9SUkF3YMnuipAAAA=="
-              },
-              {
-                "src": "media/mboom-raro/s1-surpresa",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCdABxEskcpUogy7ckAAMraJUnhwNj4vIW5SclmsGryzA9foFg0mBF+QVXa6UMGZ6PPNCSswpufkCgQ8f1vmV8TKJUsBvjnjhp7jyebdPNRk4zNJreQcVvRXuql4xnrSRN0AAA="
-              },
-              {
-                "src": "media/mboom-raro/s1-caixa",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOkH+BmSxyplPoiDjhjUAD+1ROIB2zrwLLkpwKo4bB0LwQbU5bkqm+0Mn+8YxLp9KFn/pA2FZ94qSbA0So6zrbwwNybcFi6vayI6sNd0eBhLrmBj4mr9D16wJXjhHbvfbFyShz1KTZl5fHWyRQ4rELqNWsi/tyi4ZCzz92egSzMi5OSKwe75SK8/IxOAAA="
-              }
-            ],
+            "frames": [],
             "narracao": "“A surpresa nunca volta igual.”",
             "rotulo": "Spoiler 01 · 28.09"
           },
           {
             "titulo": "A descoberta",
             "texto": "Liz chega para ver a novidade. A câmera fica na reação dela, sem mostrar o produto.",
-            "frames": [
-              {
-                "src": "media/mboom-raro/s2-chegada",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdggQAqIjFGZ7QERtxevqB475wAAP6pwZOI5mowS9kXWQwIVwTmihmGxRE0x3hwGTz9MZ/P/1Fd+GQKU/hFx3+A2cpHnRAHZvcoE5DG3rk0ar5bjmds30/cxvPyYegVH1+JlYeTdwqC/Fwc5AWo30A/kt0Ect64F1thDGgXd54Uo+6tTY03ItUMs8pyaQAAAA=="
-              },
-              {
-                "src": "media/mboom-raro/s2-flavia",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZgC7ABmXbqxW3mbBLDAA99gn5thjuEcBtD4uPcfWvK+5EkAgSRW/C6rjrWlK3Jai3ByrOjen9FCXFOl4Nk/zHXJgbL3ABd6HNyoSL0zVV3kDZ12pNkGWwmuyEO6BcBzpTldE1+aeq3v6p4zZndv0IIjJECov258lYIpSmnkG5NwXmIZM6MBGDfYr7vh4AAA="
-              },
-              {
-                "src": "media/mboom-raro/s2-reacao",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JaAAD5aGpJHPPEXolm0NgAOAkw+ReT2Z9hCoeTXe3xsbnvXf32ITl7Z+p2N9pYWUI5MMiJulBAb/3yEzulMCyAvoEY0n/NHQZbA0MXDs6uk8xOokoegUJI+PlhO4mvUc0b+9kC5RpjrI3pIafDrIZ5DE1z06KwModntatAAA="
-              },
-              {
-                "src": "media/mboom-raro/s2-reacao-2",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JbACsAywAyylxU2gRw/wAAPJCCLukaDIe1k2L7/J/RlvW8v5RJ5MuDcjbi16bZktoZSYCN+1yJPD12us9v5qkfrWprzFqNsUrPLTGAHwIB9mCizN7i+tND0tb6K78qKuj7sJDbplIspnOFFw7V/mzRqxPX1SIqwFKq+2YDPzsHaTE8e/nbiYWFUAAAA=="
-              },
-              {
-                "src": "media/mboom-raro/s2-raro",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JbACsLwABdEoasCq1DpAAAMsIEkphcgZLVskGhu8dvr1NRmplU0hXNd7XqRW+XN3m/qH8YM0oo6To6lCWA6K81F7P3Z7Esp4ApjaKjq4x/mv2xgW53JKyWNUQHcXY02T8jmgXTYDbS2MK2gkZ7jSKSMKyCpekbA/hbhlg6gAAAA=="
-              }
-            ],
+            "frames": [],
             "narracao": "“Meu Deus! Tem um raro!”",
             "rotulo": "Spoiler 02 · 29.09"
           },
           {
             "titulo": "Na minha festa?",
             "texto": "As duas decidem contar a novidade na festa da Liz.",
-            "frames": [
-              {
-                "src": "media/mboom-raro/s3-duas",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdgA43B5kERULlS7+jiEFAA/qlPFTBqrRzBY3T27fXUhSuF8RyFrXI5dubTfYOuO5MoREb6VEHiHRIaxGPU4UyEEBGIdvF0vDaR3fJbDS3L9akfcz9g+SM1iG/I5LOaHkJLT7V3iqwT6kq+QCgCLsmvqi7zMRClG/uuKod3fAWQAAA="
-              },
-              {
-                "src": "media/mboom-raro/s3-flavia",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdIMggwRStb1F1vlDJQ/3bOUAA/jOnGv4fWOe15X8R9SbtwcMwZ76uF+bHFbDadl38jCCVoqa/zdXWBtOO0jQA1oQhAj2byftI/A+6kZwGbbn/Q57kwuDT1wQ0z78mh8xAUEjgRYvKw/XkIjkq7OqvfHBY2k/6t9t4+5HY+D10PKaDr4NN59fqS0Z5EDDIg/roD/et55yYpCbbIwAA"
-              },
-              {
-                "src": "media/mboom-raro/s3-liz",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZAC7MoADRiyoUf/gOrbWWAD+v7nMgK+m+OIXyXLQ9NGZ0/4rfexJaAUlemvX2/2haGVsxpjrxV4tSZi1EVmREc7dHrbID2O2VRD3LbpbiC2EoAX25PjEBbw3Dp/g6WRMwfctPx4Prg8oBsDbK/G/HQf4AAAA"
-              }
-            ],
+            "frames": [],
             "narracao": "“Imagina todo mundo descobrindo isso na sua festa.”",
             "rotulo": "Spoiler 03 · 30.09"
           },
           {
             "titulo": "Os preparativos",
             "texto": "O convite, os croquis com um look para cada cor e o tema da festa: tecnologia, brilho, tudo prata.",
-            "frames": [
-              {
-                "src": "media/mboom-raro/s4-convite",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdBagBdbQRJ94OnOKgmhw+AAD+v5Z6FuD3SuYKf/PNLHKju4b6Kr+ogZDjz7eWI1COhI+xXFzXGQX+UiyfTQQYubAEfe24Lb05FY8dgRh789N8GWVrorF+Nvv5OuXK8vWiqcKp8Lwmx/r5B0rxrPP14CSWDJMxcR46I+64j+j9PLsxSylPrXjhMbWwAmgOaDAAAAA="
-              },
-              {
-                "src": "media/mboom-raro/s4-caixa",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdMoBOAbUMvXT2xNXnmuaYkPhAAP7RS0kvgf/mieYEqn9tNq942lFjfg9FReGOPsxid+VJ5guwl3dh+qS8Sze2EMjpocu9rT2DonBx25WveHQUAivcVCwqvi29hu+/rFCb80YvQC71qc7lLInZFJQ9loeacKrcMgg9G4Xc4lpmDwLmVieuJpp34hdIU5hxAAAA"
-              },
-              {
-                "src": "media/mboom-raro/s4-croquis",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCsB3gGy9PMbAHyUXkdCq1kXAD+HwsUg1w2J+Grf1K76dY9iN/tDgJSMn13JEmcqDfdKPDiFosbAanXNK7E3o12xtQQ8z6KaVWqqINQ75uLyq8HvWKhwZ3jCZndBa0H2BniAm4giwduj4fNu1r1fhlEdvW4Yw9UkOSIAAA="
-              },
-              {
-                "src": "media/mboom-raro/s4-moodboard",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdgMYnVS6/k5iT9kWYAAM2ktD/pytTMsoDj/l4qZegFNCOJNxSeK9snc23tcwkixlAqgYAX2rH26KObbvXDxkUctHmpxHW25Ps7FyjB/f9wF9251mxyIHFbjU5Av7it3iINv07l4kKzFdHmQzIexfr7DEYTSUUjjx//Fyi3Gq8BHA/JyFngAAA="
-              },
-              {
-                "src": "media/mboom-raro/s4-referencias",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdB3gAYUXz7okjkZd8OaYoAP7mFro9QDeVR2H+yh7b4ghdAAW8K2h7lY7yLFjMsmJJw+Q2SJTPbS+XvQ3bR4AmXzpzPS6moMHOfpTTgAVX8Wr2tmsN3TDM9ede+IamXI+idaBYUPSGE6DPtH79bGvPO36Zjub7jiSQB/4W8iaT9qTZgAAA"
-              },
-              {
-                "src": "media/mboom-raro/s4-duas",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgMZKasEryTXU/TrT2TrYAAPfAgLNuYGckxk0fgD44EOYIKhWo4o+EiNovsWG92DoLzHbAjxVlQhgNvOGd9v7WnCVL6wRczFUvlbyy6MJMbDx6bQcIzPUWpjnTlCexFKjSxPfm5T0lmqoRbljzDXDVD4H2EKlPHI0ETkbQTIaDSs+wpWJ6R/YzgNsRwAA="
-              },
-              {
-                "src": "media/mboom-raro/s4-liz",
-                "w": 1920,
-                "h": 1080,
-                "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdgAdZYmCfj5qbDYADbOirMjDkOUyS0nS5m3kJkNUsA9N0hgnuGZ0S0JNvai1u8Gi0fjsLdurHuluh8J1v4cbOEs/E5s9zCY3V3M1iZxfGoZ7TDMdivFThBQ7jVHlsNxMN1jEwVjdmtvOqUfcVkUJWt8e8T6jNcM8AA"
-              }
-            ],
+            "frames": [],
             "narracao": "“A surpresa nunca volta igual, né?”",
             "rotulo": "Spoiler 04 · 01.10"
           }
@@ -865,31 +682,34 @@
             "forma": "s"
           },
           {
-            "src": "media/alanis-jantar/convidada-2",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAACQBwCdASoYACsAPt1ap02opSOiMA1REBuJaACdM1j200otvf8IDDDAccAjH0MwuyO92va3sYbAhDtG2IPzINwzTAGvVmQA/hSesTZkbP8oGP5r26piYKPBBANRaB6jPoz9eHndsWPzoZ2stxkL+cr9WMxnWLtBFB4d+OeNQHnUes1q3//MwrOgDrV7CmuYY8N5vvWI/7d+UpdyM0Ydv513ZvCiaLr5xzwMfo79LR7kOVDmlU2Anp9k+y+dbMmblyNlfZdGI1cSk1YQvHmYHaR0Wp1SyjsQgGwtrOo0a0NmBSrLE5xWKbVoeZd3O8WG5K1sp3xdGMXitl+doiqCoBkvcXvggvwzlVWxwLZWzSFgdf1kqZqmcGoO3GJ8DfNIXQYINAO4kgAAAA==",
-            "forma": "s"
-          },
-          {
             "src": "media/alanis-jantar/convidadas",
             "w": 1080,
             "h": 1920,
             "lqip": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAACwBwCdASoYACsAPu1wrlMppiQipWmZMB2JYgC7MwN9etAXTkEgSzeiuqEG4kYrPVN7yce0RbiGeucv5SApfBK0Z2rk33EgAP73lfhd0bduso8a8I7AdGdAAuefhchn+WoM8sNyCZo9vshPBJ24mti+IWZT7TNWpp+FqnTHWKS3oWerdH5yJebr+597cUgLY3Siu3lQ4ppS28r0uRzFOKL65cBmcB4Bl+D/UYUeb8FWqggNZZtbWc9WBx2EtUMGz3IyCwru/XVDKRO5ztQkd+Xr/fExqMPjyB2rD7iS3chBuRMhYpOzDE4CCwBMCru09AdNzmp211DM6C/ylyj3i/NzZ+jjTtaB9rkGr81G1+7n0sMhkBfdOXddweg+Rc3S7PTraWH5M1WNyI7AGSVDPktj0U7vR9GCclz3WojSmcK4M7UQLfwoiXMQohEoljUjQAAAAA==",
+            "forma": "s"
+          },
+          {
+            "src": "media/alanis-jantar/fala",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACwBgCdASoYACsAPu1qqE4ppqOiMBVaqTAdiWgAsQ1lHAAD7+kkEKH0lLf7QMZ1+wUcnlyxeU1+QMR7on3QAAD+7Q5UZ1UeHE6IsOHUMXfjj66GeuIHY69RQt1YmkrBo9e3UJaVn1h0HMpkdZyA7F2nFWmowYjXlw4/p5dwUflm5p4xwCZgZVvOI2w95ZYx6bBYpLscU5Wlg/+BX6NkKTJb9DCduJeAOumcCmXbRRFrnYL/EZHqp3GB3JgE6uVA5I4aET5Wi+YaoeJLacqFJs/0Qo9TNDY4Epxknc+nOOlcmfoIHdU7ZhofnuuffL/aWXWmC+0t1mgO/bNXyPaWeRrXdyizoWDDeAiWL6sJ1Ds7p6HNz45AAA==",
             "forma": "m"
           },
           {
-            "src": "media/alanis-jantar/convidada-1",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABQBwCdASoYACsAPu1uq1GppiOipWzJMB2JbACdM4PB+PiJspJjDzkKi2z3mF7yc5By8ASxpDXKQL6VK5tJ60tjc2tAAP7m+XK1b00+L507VJbtcMcKnvzkHjR7BDb1nsS8jFCzk+5+mv4W6uxZjrfW9pKDQ1BgwqwpGZndzi9By58aCFwUoSbx72n2DDNO43btDGAx0vzrosNf5wPP0DV8tl/Xw1sgAdpC+GGJknjQu5cJgTOLW4SLPXAlsD+0G8sKplEs+BiFOtZPm7ekyQh3dP9nrHrJlwg5Dp7g6MnNkNfOM+TKxS4Io3C8SNe/iQcs+r630Jj356tnRxFIKQFYXgpOLGmlNvRkKAjIkcUcR6L8+JmdCwAd5teuXWIZfhxE/+SxSgQcMoAxDXYAAA==",
+            "video": "media/alanis-jantar/looks.mp4",
+            "poster": {
+              "src": "media/alanis-jantar/look-08",
+              "w": 1080,
+              "h": 1920,
+              "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASoYACsAPu1iqk8ppSOiKrgN+TAdiUAYbPRGJUD4WLtbRD838leTlc/NaA5ELi1/zfniq6MggQAA/vQtNqk+N7IXwWTjnYQ37pIrcId8lnr11LGjdyv8Cwa9bAbeHJJhlpJYSh6OCLR6a87iTPHX+2Rqiu74u7YW/4LqZTCsccq+q1/a7iEw8oG4cT5Y4I2YA+WY9fMnnyuDf8VDRPNvodmCs0mcesTOdTJt5K19PsIG1SjipAR/+2R6skHm8QreGbPN05MpXKSejqeDuvMJ1Fn3MqzFd2GD2Pwykk7LPg1T9WLACIDYAA=="
+            },
             "forma": "m"
           },
           {
-            "src": "media/alanis-jantar/salao",
+            "src": "media/alanis-jantar/pratos",
             "w": 1080,
             "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAACwBwCdASoYACsAPu1or1CppaQiqrgKATAdiWQArAMdvRM0wbQYyn/Jjzvtycgw+3rpnK489sFFJrYosEydwY9CZ7EnmVoAAP71k5lKWb1CiLHS9SRuHL8LE++C036UyajzntfLLzUVN4/T+wLZllKsjR3uPRJU1m2LWn+TBTUJOFxC5hXNzn3cb7fk7EMMfmrtKcS+damynBr5ua/+hqpxJI6Zae3jt6XnqOz3d1LWqakOXOMkHr6C4dGRDgmV90HKbbghug/LM0Dp5yUnyoPx7S2VHDZ2pd8nqrJIiMSkIAFKF96h4dZ7qE9Y3sQINWaUbJ9iDzmpL1JQswBcjWXyWu0uUMgXqwKJlNrSgQaT4Fa685HaocbY2LQsPURZwIOIK5mVwpH4yfyAYGLcOyOV26Ln6/nSaTEESRikagJSLxqB9/uD+V7nMAA=",
+            "lqip": "data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAADwCACdASoYACsAPu1qrVCppaQiqqgBMB2JZgCxHsHCvvOZ4DnzFLaKBdobWC0CFMCKMnEWvkGCNwDzjZhkPWr3MwTTI+Ja1TsUOg1kfl7ouAD+rFffEMh5/YzDwL3yWoz/j+HC2HtzaOzh8yUiKOijdOs/TaLsTOu2m1od2IwU3WASjt/fkz4nZEcOfrFsvTnn/yFHo+cw8A0Lu4if8FuI62BYbUjxZhO3q6sJ0jAOO30kscPK0WLlnJj+W63TwkqasEbgE7NBmPxkhW3SGO4IbeCEWHVg2jHxUQuB/AoKdHUSfNDIWoKkIRNqJ6ESrca1fDLge7Xs3qcYgOKND2pkrKi0l2E4sqpQ+n3HEPRrdFL/67k2OywjeT3lbQ1ejHW63wXg0XgpZPQva2rQ8o8DmadzFnClE4Wa7tG4aJpPtEQp/uKcUbwqWGyOCtdJdbLWbxi2O8MLC0ot9NpfIOhj9SE33ggpD9ZZ5cFlPrAl8/1S/J+skU/serm0puPxC4DMjFJWc5M6pVJ/qgSszshaCOyc+988Lv7Gd6ToNUP2BFRG0roDf285Z724a61HgAA=",
             "forma": "p"
           },
           {
@@ -907,77 +727,18 @@
             "forma": "t"
           },
           {
-            "src": "media/alanis-jantar/fala",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACwBgCdASoYACsAPu1qqE4ppqOiMBVaqTAdiWgAsQ1lHAAD7+kkEKH0lLf7QMZ1+wUcnlyxeU1+QMR7on3QAAD+7Q5UZ1UeHE6IsOHUMXfjj66GeuIHY69RQt1YmkrBo9e3UJaVn1h0HMpkdZyA7F2nFWmowYjXlw4/p5dwUflm5p4xwCZgZVvOI2w95ZYx6bBYpLscU5Wlg/+BX6NkKTJb9DCduJeAOumcCmXbRRFrnYL/EZHqp3GB3JgE6uVA5I4aET5Wi+YaoeJLacqFJs/0Qo9TNDY4Epxknc+nOOlcmfoIHdU7ZhofnuuffL/aWXWmC+0t1mgO/bNXyPaWeRrXdyizoWDDeAiWL6sJ1Ds7p6HNz45AAA==",
-            "forma": "t"
-          },
-          {
-            "video": "media/alanis-jantar/looks.mp4",
-            "poster": {
-              "src": "media/alanis-jantar/look-08",
-              "w": 1080,
-              "h": 1920,
-              "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASoYACsAPu1iqk8ppSOiKrgN+TAdiUAYbPRGJUD4WLtbRD838leTlc/NaA5ELi1/zfniq6MggQAA/vQtNqk+N7IXwWTjnYQ37pIrcId8lnr11LGjdyv8Cwa9bAbeHJJhlpJYSh6OCLR6a87iTPHX+2Rqiu74u7YW/4LqZTCsccq+q1/a7iEw8oG4cT5Y4I2YA+WY9fMnnyuDf8VDRPNvodmCs0mcesTOdTJt5K19PsIG1SjipAR/+2R6skHm8QreGbPN05MpXKSejqeDuvMJ1Fn3MqzFd2GD2Pwykk7LPg1T9WLACIDYAA=="
-            },
-            "forma": "t"
-          },
-          {
-            "src": "media/alanis-jantar/mesa-1",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRogBAABXRUJQVlA4IHwBAABQCACdASoYACsAPu1qp08ppiMiKqwBMB2JZACdISJ7ZS/6l0FAjzEjWtJJavlvfcv5A+ADwuJ89wQBu4k+MBeVziNzd8Q+2NnyxWAA/u9SDXgZ1JBgoRqiUkm2zlN0U1YECHr+Q403YOBH0lSeAahm3VD+6y0EBy6ExXxXEAgwERwRiigI75KZVFZ4dzqd/sXIwtWGlktYmBQj4wQXdKBSjmTruSIhuFZfASojFYEO/n7p4HPY2S9fvmApCSF4nZC+cZxdkAaG1ID5ZyZY65g2CF+AtuW9Sa3Kggy58GlJqzwaWTr8XSionvcqkqWCwKpezIYxwgyby0zrSfTzDhrt1FqIZujPdQK8mPHwBnBGd4sBafxZek7lBRcrmpNpR5wvMrRTfeOV80F41x7JXap6/YOd4Kg+270CY/23OT5kP4/ggBPEDtCq9M3ttMm0p1QmnHTd9exgGJ195LGwg4qEgxZKYWaLEMG5jOR6Bon64TihEY17k6BW8AAAAA==",
-            "forma": "w"
-          },
-          {
-            "src": "media/alanis-jantar/bar-2",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4IFwBAACwBwCdASoYACsAPu1ssFIppaSiqrgIATAdiWwAv2ucw9gCiJKColA/2WzGPkdPr5TqDZb7JQZQOt8dPWWvpArk4ojr+q4AAP751dFLsXAtNRjkpERbhIyc7Aya4XB03E1IePJcfk+/4KrRc0QBXJQD6BCctR+J0QuXVg2MJc1Q5ACq3k45dfoecVHidWX6Z55QopJE7ZXCpVN1grt+o+yndhYxoPbsKFLsqbunYa0N7axh12Thj/KMTwpYW2B8YcnyCz5aikYlcKX80/ZAPsMeNtwhhL0SO+qkeUCBLtexIocs4LRdS6TqzcCSsej2dBTnC/HtkWq+T3dSuDSVJdWGAqrg03JGrN8k2Sl+0pAqfVA1Y1CPt1+bOPSFc9l3O3DsZOGHLrDH5XDTSuN7sywCtVQJTrI8oOOK9Xf1I/pQj15SaPoXjnVHeaBwJZBBJ2SUMYbwj9jIeNxCAAA=",
-            "forma": "s"
-          },
-          {
-            "src": "media/alanis-jantar/chef",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAAAQCACdASoYACsAPu1srFEppaQipWzJMB2JaACdMoR+KI2+PzOHo/qDd+JrTY8YfUBjsjQX8lG43VkSsrfJKX6pHIAz678ovMGAAP7SJrEh6joljkwt/4F5Mtj1B7uQJnp95wuu8vXXdilzFPONDGkanwbqe6Nb0nlPrN/nqgXW49poOWHEh0GHqAFZBWft7n376yOOOmRGy1GpUbgNe7bDu6pAG4N+5XhCJ47M6ZZ2/ImojEEwId0bnI3+uvL/9/RX9uXZ4DICyAS5hIA6zakZBxexKsPy3ulvOfY3lesq43nXzwzSWL/lrI3FOuWspiOz1NtQhZZM4jsHGRabI8pgO1dnzNiGHGTM31KhDf+5nDCWG8BSXkDcnM7lh9ixoXV/c96IdBtlqYG7Rm/fcr9USeIAZ4Qf9SZQWBDUnzCekAAA",
-            "forma": "s"
-          },
-          {
-            "src": "media/alanis-jantar/pratos",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAADwCACdASoYACsAPu1qrVCppaQiqqgBMB2JZgCxHsHCvvOZ4DnzFLaKBdobWC0CFMCKMnEWvkGCNwDzjZhkPWr3MwTTI+Ja1TsUOg1kfl7ouAD+rFffEMh5/YzDwL3yWoz/j+HC2HtzaOzh8yUiKOijdOs/TaLsTOu2m1od2IwU3WASjt/fkz4nZEcOfrFsvTnn/yFHo+cw8A0Lu4if8FuI62BYbUjxZhO3q6sJ0jAOO30kscPK0WLlnJj+W63TwkqasEbgE7NBmPxkhW3SGO4IbeCEWHVg2jHxUQuB/AoKdHUSfNDIWoKkIRNqJ6ESrca1fDLge7Xs3qcYgOKND2pkrKi0l2E4sqpQ+n3HEPRrdFL/67k2OywjeT3lbQ1ejHW63wXg0XgpZPQva2rQ8o8DmadzFnClE4Wa7tG4aJpPtEQp/uKcUbwqWGyOCtdJdbLWbxi2O8MLC0ot9NpfIOhj9SE33ggpD9ZZ5cFlPrAl8/1S/J+skU/serm0puPxC4DMjFJWc5M6pVJ/qgSszshaCOyc+988Lv7Gd6ToNUP2BFRG0roDf285Z724a61HgAA=",
-            "forma": "m"
-          },
-          {
             "src": "media/alanis-jantar/servico",
             "w": 1080,
             "h": 1920,
             "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAAAwCACdASoYACsAPu1oqE8ppiOiKrgN+TAdiWwAo/vCqjsTwwUvG3c0FAJ+2nplkVA2yujtVLfdJwW4aqfAQp50jRN8tutT5rStAAD+8hTVLqLFlPbaaBl0VJiharNR+nJZ6uFK/UsqiIU5B1Z6c0EjU9O7dQ1n7Tz8YIgIxwoFpcst1x8iU+0rh7046V2NWYrivyf6V34d4i9Kvvy1l6GsUt6lQIt+UUWS8Ex0fZvnQs988GQpsu6d8Tkwcf/nz5Je8g24y78JNfXea15UwTUp921B32hJu0HdvHj/O6ZcTJIaMKkD63tXB9SF0FzwCB23/792WFlbuFcn0dyhklMDLpazy2HMtx7w6lQ4uvlsCMKhlxDCijlG62qsewzGuVhBfGsmpe2Wzahkyy1468KDbAMr3Cp6KBhK9YFGhacNgHL13EZGbARRMgQO83sgAAA=",
-            "forma": "m"
-          },
-          {
-            "src": "media/alanis-jantar/detalhe-prato",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACQBQCdASoYACsAPuVYp02pJKOiNVgMASAciWQAtulXAfjN4jGleG3smFvhTyCVmlURnppdAAD+9W9r65NuKmhlAxgZ8b9+rbZ9BimIgtXuQbdPEO2aDhm3NIIMGada6GAIexuXrXjlCyig6C5ert0OngvTuot+Z2xW6Q7RJVUemXCT7ueWeePWFVOCfHP0636NVYAzfiKNcpMdbfXW0/SKmTSScHit+CB+HR/WCdO8lRMd0mlAc1bD88l37UssOHkGxzHyVLQOdnBcMRPcciiJwg4Vmdl5emC58Is5HtlUglAA",
-            "forma": "p"
-          },
-          {
-            "src": "media/alanis-jantar/convidada-3",
-            "w": 1080,
-            "h": 1920,
-            "lqip": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAAAQBwCdASoYACsAPuFeo02opSMiNVv4ARAcCWoAry09OswGZxHX1JLk3WBPoKxXGrlORLaN3CHD2I0lr0sL2UB34AD+zO2Ogya1YONIIhs0a9KQomcwGF/JZL5q/G14KDh++3xvTz7TX19Vtd8VxTaNWF6+LrRwGh1gAojuvpBf+xBt44c7NcXSrUxvHEnnjwTnBmzPTDBKYyuoojFHVAmuj4pcIK/Cq79OxQTs/VKflfq0JX9xyBqTmTGL5EXMHyJGgvus2u68S3dE3FxLTp6j8x7gv8lB/HyFr30qq6B1uJMwgvbHEBsZQNz635Lj0Y7ApwsDa/kV1IJRtBQI6VEMxVafbdFMKCfoIyD+cOaS8tod5JQNKrMYHDnKdBJ5IbJ6R4iLgAA=",
-            "forma": "m"
+            "forma": "t"
           },
           {
             "src": "media/alanis-jantar/brinde",
             "w": 1080,
             "h": 1920,
             "lqip": "data:image/webp;base64,UklGRpIBAABXRUJQVlA4IIYBAACQBwCdASoYACsAPu1irFAppSQiqrgMATAdiWYAnTMYJcMZTuy+lv+L6WT6xQZlHZ+cUgApcdnzQJILg3aZ59yB1Y5kiAAA/tztToSy+8cSGZvGfA0Z+RpL/bYPF++5hVYc7b1wkZc1wTa+Fl821Xnpxb7Q2SdMp65LRVcAUWBjyh7y/z/dpSpxKyh1Bz7uKqZnzaUgd/oZfjjh9Gb5nWLEacztofqLb+3RfI44Pf03w+mRsg/DjON8r6fgSTRi2LXtctPzr7+ACkI4GtBCj42eVlm/LmiQCApTzVONeck/9kNHFZfZ+LPygoVXHxUsQmLC9rqpGvfvYm5ElZOKIrNfqVTWscxl+Y4H1VsRqd74PSfgagIEMow97cxFUKWmgOc1G5W2KCsz6qvqdflTjygD3d/dUN67GqLO8SPnIQGodRtj2FW/sqMCAOaiEAv9T5m2BesAQElLoV1zBKFizeryrW1W5AfZbx+MFCj/uT6BUpWyJUbFWouJf7C7cCkiJFchewCIWAA=",
-            "forma": "m"
+            "forma": "p"
           }
         ]
       }
