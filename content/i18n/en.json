@@ -94,7 +94,7 @@
             },
             {
               "titulo": "What was left",
-              "texto": "Black screen. A framed photo of grandma with the two boys. And Curtis, grown up, slumped over the table: the film shows the weight before telling what happened.",
+              "texto": "Black screen. A framed photo of the grandmother with the two boys. Then the grandmother bent over the table, among bills she can no longer pay: the film shows the weight before telling what happened.",
               "frames": [
                 {},
                 {}
@@ -171,7 +171,7 @@
         "Editing",
         "Color grading"
       ],
-      "resumo": "Behind the scenes of the Drop the Fear campaign, LIVE!'s collection with Medina. A vertical film showing the set, the beach and the portraits, while the brand explains where the collection comes from.",
+      "resumo": "Behind the scenes of Drop the Fear, LIVE!'s collection with Medina. Before cutting, I went to understand where the collection came from. From there, the edit stopped being just behind the scenes and started telling the story behind the pieces.",
       "blocos": [
         {
           "titulo": "The collection",
@@ -185,51 +185,17 @@
           "cenas": [
             {
               "titulo": "The symbols",
-              "texto": "The film opens on the details: the piece on the hanger, the orange M and the seigaiha pattern.",
-              "frames": [
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The set",
-              "texto": "Monitor, camera, crew. The behind the scenes doesn't hide the production, it shows it as part of the story.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
+              "texto": "The film opens on the details, because that's where the collection explains itself: the M, the seigaiha, the piece on the hanger. Viewers get the idea before they see Medina."
             },
             {
               "titulo": "The beach",
-              "texto": "At the beach the pace slows down: cool, bluish light, sea, board and feet in the sand.",
-              "frames": [
-                {},
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The portraits",
-              "texto": "Between takes, the portraits of Medina wearing the collection.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
+              "texto": "Then the pace slows down. Cold dawn light, sea and board: the wave that inspired the collection shows up for real in front of the camera."
             }
           ]
         },
         {
           "titulo": "Editing and color",
-          "texto": "I cut the film weaving the talk about the collection into the day on set, and graded it: cool, bluish tones at the beach, warmer ones indoors."
+          "texto": "I wanted the behind the scenes to tell the same story as the collection. The cut goes from the symbol to the real wave, and the color follows that path: cool and bluish at the beach, so the sea feels like the dawn it is."
         }
       ]
     },
@@ -239,59 +205,12 @@
         "Editing",
         "Color grading"
       ],
-      "resumo": "Behind the scenes of LIVE!'s tennis and running campaign: clay court, hard court and running track, with athletes and models wearing the new pieces.",
+      "resumo": "A LIVE! tennis and running campaign about training and persistence. In the edit, I let the athlete's words lead the film, from the clay court to the track.",
       "blocos": [
         {
           "texto": "Training teaches you every day to never give up and always want to get better."
         },
-        {
-          "titulo": "The film in frames",
-          "cenas": [
-            {
-              "titulo": "The arena",
-              "texto": "The opening introduces the place: empty stands, the ball, a focused face before the game.",
-              "frames": [
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The clay",
-              "texto": "The orange of the clay dominates the film. In voiceover, an athlete tells how she got her younger brother into tennis and how training became routine.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The track",
-              "texto": "Running comes in on the blue of the track, shifting the palette and the pace.",
-              "frames": [
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The portraits",
-              "texto": "Portraits and product details close the film.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
-            }
-          ]
-        }
+        {}
       ],
       "titulo": "Second Serve"
     },
@@ -380,92 +299,9 @@
       "funcoes": [
         "Editing"
       ],
-      "resumo": "Alanis Brand's launch dinner, told in 32 seconds. I received the footage shot at the event and cut a fast vertical film with a lot happening at once: guests, the table, the bar, the dishes and the toast.",
+      "resumo": "Alanis Brand's launch dinner in 32 seconds. The idea was to make viewers feel they were at the table: quick cuts between the guests, the bar, the kitchen and the toast at the end.",
       "blocos": [
-        {
-          "titulo": "The film in frames",
-          "cenas": [
-            {
-              "titulo": "Arrival",
-              "texto": "The film opens on the chandeliers and the menu, then quickly introduces the guests.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The table",
-              "texto": "Wide shots of the long table and the room, cut with the welcome speech.",
-              "frames": [
-                {},
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The bar and the kitchen",
-              "texto": "Drinks being made, plates being finished, food details. These short cuts set the film's pace.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
-            },
-            {
-              "titulo": "The toast",
-              "texto": "It ends with glasses raised, closing the night.",
-              "frames": [
-                {},
-                {}
-              ]
-            }
-          ]
-        },
-        {
-          "titulo": "The edit",
-          "texto": "I didn't shoot it: my job was turning the event footage into 32 seconds. The cut alternates wide shots and details in quick cuts, so viewers feel like they were there."
-        },
-        {
-          "titulo": "The looks",
-          "texto": "At the same event, a second video introduces the guests and the brand's looks, one by one.",
-          "cenas": [
-            {
-              "titulo": "The guests' lineup",
-              "texto": "Each guest in her look, in the same framing, with the city at night behind.",
-              "frames": [
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {},
-                {}
-              ]
-            }
-          ]
-        },
-        {
-          "titulo": "Watch the looks",
-          "itens": [
-            {
-              "titulo": "The looks"
-            }
-          ]
-        }
+        {}
       ]
     }
   }

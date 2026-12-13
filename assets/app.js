@@ -206,6 +206,21 @@ const BLOCOS = {
     </section>`;
   },
 
+  /* Galeria de takes: mosaico com recortes variados (t alto, w largo, s menor, m médio, p panorâmico); aceita vídeo */
+  takes: (b, p) => {
+    const it = b.itens || [];
+    if (!it.length) return '';
+    return `<section class="bloco">
+      <div class="sec-head"><span class="mono">${esc(b.titulo || 'Takes')}</span><span class="mono dim">${it.length}</span></div>
+      <div class="takes">${it.map((x, j) => {
+        const fo = x.forma || 't';
+        if (x.video) return `<figure class="take ${fo} take-video reveal">${player(x.video, x.poster)}</figure>`;
+        const f = norm(x);
+        return `<figure class="take ${fo} reveal" ${x.foco ? `style="--foco:${esc(x.foco)}"` : ''}>${media(f, p.cor, '', j)}</figure>`;
+      }).join('')}</div>
+    </section>`;
+  },
+
   /* Mural de bastidores: quantas fotos quiser */
   mural: (b, p) => {
     const imgs = b.imagens || [];

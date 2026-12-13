@@ -149,7 +149,7 @@
           },
           {
             "titulo": "O que ficou",
-            "texto": "Tela preta. Um porta-retrato da avó com os dois meninos. E Curtis, adulto, curvado sobre a mesa: o filme mostra o peso antes de contar o que aconteceu.",
+            "texto": "Tela preta. Um porta-retrato da avó com os dois meninos. E a avó curvada sobre a mesa, no meio das contas que não consegue mais pagar: o filme mostra o peso antes de contar o que aconteceu.",
             "frames": [
               {
                 "src": "media/unstoppable/f-porta-retrato",
@@ -347,7 +347,7 @@
       "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAADQBgCdASoYACsAPu1srlCppiQiqqgBMB2JYgCxHyHObjW0VwD9QCPLMZR8DLF8RpOo8rYCXa3rxSBGLfNb8KAA+PnMFfy9JmRFSIG0HRgmbaTfnHi6RB7rmGODgq/4EodupCVlL6jQPz1mk+bLLnESeM1fXGO3yCjH1ZVamBRmsNI2ZY29CdrhWYOp2rrm6LIg73Y5s1BbPUH4AJo1HQNn/zD5SPTvpzwEjPlTj90ZcTy8kMB6n2eYCYvCRjpcsl0AFycq03leT77JA4UA+DHIDJ9TBALGhDQ+qOpLfNU9oonP9G+7Es4gbJwVkbYQE6OK3LGFdCisU5fy3/WFrx8Vh0asqlSSEboThVwtpDGr9zwVuEl7/Hu2i+7yt12MpwfypASVWl8BWAAA"
     },
     "duracao": "1 min 55 s",
-    "resumo": "Os bastidores da campanha da Drop the Fear, coleção da LIVE! com o Medina. Um filme vertical que mostra o set, a praia e os retratos, enquanto a marca conta de onde vem a coleção.",
+    "resumo": "Os bastidores da Drop the Fear, coleção da LIVE! com o Medina. Antes de cortar, fui entender de onde a coleção vinha. A partir daí, a edição deixou de ser só bastidor e passou a contar a história por trás das peças.",
     "blocos": [
       {
         "tipo": "texto",
@@ -364,7 +364,7 @@
         "cenas": [
           {
             "titulo": "Os símbolos",
-            "texto": "O filme abre nos detalhes: a peça no cabide, o M laranja e o padrão seigaiha.",
+            "texto": "O filme começa pelos detalhes, porque é neles que a coleção se explica: o M, o seigaiha, a peça no cabide. Quem assiste entende a ideia antes de ver o Medina.",
             "frames": [
               {
                 "src": "media/live-drop-the-fear/camiseta",
@@ -387,44 +387,8 @@
             ]
           },
           {
-            "titulo": "O set",
-            "texto": "Monitor, câmera, equipe. O bastidor não esconde a produção, mostra ela como parte da história.",
-            "frames": [
-              {
-                "src": "media/live-drop-the-fear/set-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBQCdASoYACsAPu1qr1GppaQjpWsxMB2JYwCsAC5tZhRB/0lONkj2JO2jrkYUJbRM7HQAAP7ipMBaiy+QFJSr1eZtJmuFssHV7GW2bTtfb27zg68owLvKXOVdVCy81efX3gHKQkH5P5ME1/o+r+o4KcRAqNi4aJujng+tMBk3nO92yOoiGN8fl3EBnILBRvxzoKnGPwAAAA=="
-              },
-              {
-                "src": "media/live-drop-the-fear/set-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBgCdASoYACsAPu1mrE+ppSQiKqoBMB2JQBZwAs967WNbUqa0lXySQBg2hEFvFBuP7KprFYMMAcE0hHsMEAD+7PFbdlo9EqT4h3XvxXWV23jS8AXside42KRZH3IA8WnUk81t3AJ6FnQ/cViKZkUKCL97triXEAp2pRQhYgJvsLuxGWqjjrhk8RnPuACCIMkXjCAOUE5skCkq5NbmB+bU7oVBpA8wwd0m3SOLgrXxbqyhoZNjlXluFXrtCENaugAQRFWSAZDSEb/868I0xjOcqmNyYgZHXhgkNvSrNxw3ZLgAAAA="
-              },
-              {
-                "src": "media/live-drop-the-fear/set-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBgCdASoYACsAPu1mqk6ppaOiKrgN+TAdiWUAyFwitm+PqBaDO6ZCqvvm5mkPjUgSPJheenJGMWzgAP70LAccHTqASPqhJb3LUS9CWr3NiLeFaNfVsXGhrxBRHvo17mNw7A+7thln+8wKs9WzU5jaeXkulxOiXSBWzGhGbiCgFAkrSsnXqktq8YHQTpQB7C22LIasd9uu3KoujbYeY0o3fwAAAA=="
-              },
-              {
-                "src": "media/live-drop-the-fear/set-4",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRoABAABXRUJQVlA4IHQBAADQBwCdASoYACsAPulipk2pJaOiMAqpIB0JQBjmgUSziugYcmTIOYzPJOZxl2mVrPRxGD3V1HdtCDHPmuidzHtnCcBlGMM+YAD+yGZx4BTLkLFj0hJDflHzml+y1OhOIsiEam7CEp9Z3/XZvon0MFmx60Oi23UhfAWqCDJ9Pi7j0ZDB8KnJyX6Gk5UEQu462AGeW61hVHf7W2zGoQOltO8n25FdktxEtweAddUB1zAulL08OP9US+iwUrj6WYWAHjjgSxEIR5xnnc4KDaUnv31weOOe8nHc4Lvqt6eu8NiTWfTL3bXFzvq28bH+0925//v6O4iWCp40Y+aFV627yvsCdKn4mIOqYlhYlrPwSXR2yhd9EU98BeZQ6XfbZhfjhPgWUAXlo4+4174U94jQ2uMxXQUl2Cs4AhfYmCk3oxhh+sEqtdshMzFcQgiJm6wr7uVWHXl4W4IFv3IIPXk+5n626zNuasorOjPU9scYvFftV3pYAAA="
-              },
-              {
-                "src": "media/live-drop-the-fear/set-5",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAACwBgCdASoYACsAPu1mrE+ppaQiKrgMATAdiWUAynwIAq3EUvBdfUbHN/DBGLaAeM398NJJGoaAnzYde9nlgAD+2lAgqSnXG9365XJPgje15lQO2AvdS/K/skBpTH2zLHJKqTagRvlJsRpthqSDynd9BLQsR+6vsiPV8C5W7liGxCNNgqs/hvMHZXMgLlkAHWQII/lMB02cTrVjk20i2zfhJWOzIndJrehFLJMRE2uImdn2b1XYi7oMMF52nDF0g3ZY95KsPBtdV7OVSJu4hUdzIcqotIvORE91bU/V4TO70JpM3TTA7rhLKLJ1HGcuRAA="
-              }
-            ]
-          },
-          {
             "titulo": "A praia",
-            "texto": "Na praia, o ritmo desacelera: luz fria e azulada, mar, prancha e pé na areia.",
+            "texto": "Depois o ritmo desacelera. Luz fria do amanhecer, mar e prancha: a onda que inspirou a coleção aparece de verdade na frente da câmera.",
             "frames": [
               {
                 "src": "media/live-drop-the-fear/praia-1",
@@ -451,55 +415,13 @@
                 "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYACsAPu1krU+ppSQiKrgMATAdiWUAy6QLkpyadGx1sAwQPBfyvh+Sy7XUAAD+7qF9nPWcWMS6hnnck+lwDKZaHhd/OWJxe/RXLKjITNSgvQ8iNa3chtktJ13fOQDsIwgxYIA93S+dcOi+HuYiZB7j9Z/lhrKJhV4GFia5myfentMKl7b4FJoNiAxm4AAA"
               }
             ]
-          },
-          {
-            "titulo": "Os retratos",
-            "texto": "Entre um take e outro, os retratos do Medina vestindo a coleção.",
-            "frames": [
-              {
-                "src": "media/live-drop-the-fear/retrato-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAADQBgCdASoYACsAPu1srlCppiQiqqgBMB2JYgCxHyHObjW0VwD9QCPLMZR8DLF8RpOo8rYCXa3rxSBGLfNb8KAA+PnMFfy9JmRFSIG0HRgmbaTfnHi6RB7rmGODgq/4EodupCVlL6jQPz1mk+bLLnESeM1fXGO3yCjH1ZVamBRmsNI2ZY29CdrhWYOp2rrm6LIg73Y5s1BbPUH4AJo1HQNn/zD5SPTvpzwEjPlTj90ZcTy8kMB6n2eYCYvCRjpcsl0AFycq03leT77JA4UA+DHIDJ9TBALGhDQ+qOpLfNU9oonP9G+7Es4gbJwVkbYQE6OK3LGFdCisU5fy3/WFrx8Vh0asqlSSEboThVwtpDGr9zwVuEl7/Hu2i+7yt12MpwfypASVWl8BWAAA"
-              },
-              {
-                "src": "media/live-drop-the-fear/retrato-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAADwBwCdASoYACsAPu1eqk2ppKQiMBqqqTAdiWQAvYtnQKQrrc9mbgrMyHl9ezT77L5pMKmR4gCR1mF3bAgMmKpW+lVVdXVE/AAA/r2uxok/PTW91SES8CrGYvvR+Yf52p34KJv9YJmVkJmpCYG6FCUWMU4M3TGmHNCaWy3aoeKLHR1u/YvF0qVtAjLAAyf9u2miJnOvaPE3otYLiqHm4LQb+gBWeynvzlXWkw4XtDXfXvPdSo/0FRk7C6DIQ7U/SOXkFUm/NqsjrS3yLqQ6K2aIJOHQ6pT7K49UEvd01Amp1MmX/vEHz5vOTN7pEOpMrpX68aOoYgdCJUaDCaDosGZdHrErHkr+4oh+tcR7iktvnSQAAAA="
-              },
-              {
-                "src": "media/live-drop-the-fear/retrato-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAADQBgCdASoYACsAPuliqU2pJaQiKq35IB0JZgCdMze/2DCQl24eX9ZyqK6pBanDUI/NBGFHF9ALY8yR6KfrLgAA/uL2rQogaWUtDS6iI5G+gND09Gbg0Eks0bmJ27gcppm2t/fwRPJQqDwSRKO+/2ltgniLTH063GlZsLXBqnoO/3WO8LvBzP+gg2TAXvGwSfIl9s5p+fEvJUeINIwKOMfePfhwAtl4ekyJu1w6ffoLR6SvLk7244O0ZzdqbCZYmGqpb+g8aRd7q/ylYozvxQrHYGhqgbODeAgFYDSwmh8nWlCYIb3pV2EQT3Y4HuqvrCAAAA=="
-              },
-              {
-                "src": "media/live-drop-the-fear/retrato-4",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwBwCdASoYACsAPu1oq0+ppiOiKrgMATAdiWMAxvWNAkqHpmvfdo0USVGXc2h0VsH03F0JkfPxw2xgyYGIWf0htYAA/vHfGpxKsocfQ2CjM79fNhPaSJl8Dk9YLdgWNBkMza8sUPJMD12R3VvrNw+wVzLBe0XBOO0BjaTacJk8ybccF8uSGZgV1ivVx5TqQwxy1r/Bqj9Am2ovesEEDKOPUGaUm/wZbWYMszG50JKprygPQLS6GifFqni/8uIkPOLePGEIr6a/et+vl4jKJcXjZqDekJfjDh1rsgkz0ZDA8NBE3Y89LZDO5MkxZW2bmVj3cHxpfjs/QhOrKECeVGGi+tDG+DETWB4XYHVIAAA="
-              },
-              {
-                "src": "media/live-drop-the-fear/retrato-5",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAABQBwCdASoYACsAPu1eq02ppSQiMBqqqTAdiWIApIHdCp4CkEDiVIafPNM5hh8ZlUX0PDaAcUDz3dQvIG/dpJs+FfaAAPxs1K/tj2x5DupOqd9PfQHJQADNHpbJRjqrk8nrYdD9glA3RhbZ+YtR/uB847X5piHL4vBxUv/v1MaYwbqfDR+4P3p5LxQiVZea6tuzsGTeBAQW7pS5Nae4nkINZlxZia3e6PMB4ndXE1263HiGvIzv4bQP+1D2kKzN/9OIYbkCiaW3vjqd7Br8HHvKmZ7bS4hoQPgyVIWXrsVa4mM1UqVC319bpSDX1DkHlL6CcEeUIAwBQGIDfEMRtCFY+OAW/2Z0XIkD3FU0EVa0UywP9rwoWLci9M8zJqzjRKMa98bTgAA="
-              },
-              {
-                "src": "media/live-drop-the-fear/retrato-6",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAABwBwCdASoYACsAPu1mrFAppSQiqrgMATAdiWMAx2OO74Ca2juaeAPVZbMYGkWwjOfWnSQ+H6va/q13yVGoIU9D0grmQAD+8eBojke4TcswJGyiB+SIpOmiFedvqkYUNcMXfPTeo3lAfW5sLj0zqqoyv3OKUw4KGq02721a0gyH4K6xVXFIDV6nENUkr3Neh+XBL6Q979/MDzPFfKvNvKO2N7u233rLuur8BbYmWbD/Ux3mukaVb+wakCzcyVnpebfdDKXOEseyqLw9qQ9jDSNdGcY5hTx/TptNDMY4tXatkz5AHYQBvNWt717Sg2OJP410QiDuiMS74dxS1MFEEnj9AjwFn9KdXTaUfsObVxE11Y2GnWg8YbNTDR9GPKrVcsg8PMnYQwAAAA=="
-              }
-            ]
           }
         ]
       },
       {
         "tipo": "texto",
         "titulo": "Edição e color",
-        "texto": "Montei o filme intercalando a fala sobre a coleção com o dia de set, e fiz o color: tons frios e azulados na praia, mais quentes nos ambientes internos."
+        "texto": "Quis que o bastidor contasse a mesma história da coleção. A montagem vai do símbolo à onda de verdade, e a cor acompanha esse caminho: fria e azulada na praia, para o mar parecer o amanhecer que ele é."
       }
     ]
   },
@@ -525,153 +447,147 @@
       "lqip": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAAAwBwCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTM0RyBAATix3ZqBaX6jbyWrIhOzO7ijTRRJpdqEAx1gl/z0J+AA/qJzYJ4f1usDDQ9DsvccYgZ1edaKICF/+iq5Xnd9f/+yCxLdTTiJV57ZvBDjcJ7/7EfBhOMNJ3skQoaXM3rtXsfbxWYHlLWh8xUnwHMsi7cJglkpbU56H/QsgAHilqGGt6E4m3WYFULj3rRqmk/5MYarsfyK/ip4mfGlK3A2pI1H0Fa1PTd/m/pouActTlMwR9OYRtFQoo068i6OjUWeo4Ca3bnB33Kpzr9E9xsjA6wZyoXFa+I+vkPEwK1T8olUCLdUdpCf8AyqHEjdqjXrGzLMYrfc3S9m740g9dQAAA=="
     },
     "duracao": "1 min 31 s",
-    "resumo": "Os bastidores da campanha de tênis e corrida da LIVE!: quadra de saibro, quadra rápida e pista de atletismo, com atletas e modelos vestindo os novos itens.",
+    "resumo": "Uma campanha de tênis e corrida da LIVE! sobre treino e insistência. Na edição, deixei a fala da atleta conduzir o filme, do saibro à pista.",
     "blocos": [
       {
         "tipo": "destaque",
         "texto": "O treino ensina todos os dias a nunca desistir e sempre querer melhorar."
       },
       {
-        "tipo": "historia",
-        "titulo": "O filme em frames",
-        "cenas": [
+        "tipo": "takes",
+        "itens": [
           {
-            "titulo": "A arena",
-            "texto": "A abertura apresenta o lugar: a arquibancada vazia, a bola, o rosto concentrado antes do jogo.",
-            "frames": [
-              {
-                "src": "media/live-tenis/arena",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRkABAABXRUJQVlA4IDQBAACwBwCdASoYACsAPu1wslKppiSipWmZMB2JagCdM0XzRK0A9dbUWUck5o0IXuFxgAbc9idttuyx8+WoZ2/kAvwKeeVHHbAAAP7jU6udXssNl3eQly0tCtLSFWlWbG2ykTyJFA1RTkn2r7sAjY3GvpVeRJR7chslXCWKblj+RSguV6QVj8oNMQbw60Zj54A19NPzi+Uu6WghWFTQRmg6hMEqVeRgcJOjaiq6yX7QR/gN9AHYQpwtReK8myOj7rKBnNQZIwWC4V1pfZFW/QO+TGi9TS1uVYnqwdE2oZnoP7MQ5oKrvRAqqU6/xnZE/lUPpbRXk2aJzVDPVmkzqRkOG6sxrF9yIF3OdZkSXHunqlX44Sd9pBaKLHSDnaVtYABzc2lG0Y6UG4yurCtU+w7HHdDT32fAAA=="
-              },
-              {
-                "src": "media/live-tenis/bola",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoYACsAPu1gqlAppS0isBVaqaAdiWIAtvumREflBe26w3kuf3kPoPpN4mFGmnvF+MRwAP7wV0lqvqbh0D9u8M0csAaK8QYSmvj+Outv5YkL/rL3d/2BtlpflnBAKsD0Yx1dp9z+70proKbHE5mxpUR3n9OlenskcjYnP0kJ0AB+wf+gwHQAE7FRdT+o5LZwXewib/EjQyutILnbjPcQ28qlAfS6d8BknAAAAA=="
-              },
-              {
-                "src": "media/live-tenis/perfil",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACwBgCdASoYACsAPu1gqU2ppSOiMBVdUTAdiWYAnTLyASQ/Vc3ESEfNvEqs5cRjwu9q2mxRcpde6URZ+eKaAAD+W8WsSJG1H6eRHlAlezlT1DCO1Is1uLPSDZr8NJCIR6rr6CuacWUNkDeClsEqoSoEr2flYGd3Dag7qBSo7a+sHaw5vauAvheGQ0Wd62kynDCyQhEmg6zwAVziArMrC5OQplgiPOcZM2WkE7uLwkGP+hqCCnRohtgYHfbCnfrx7Jo/BmyZAfOn+vx2kxssBw3Pv3l3zApXUP4y7drpmdXATUzpmFFmP3Bp4mNTAAAA"
-              }
-            ]
+            "src": "media/live-tenis/saibro-3",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAAAwBwCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTM0RyBAATix3ZqBaX6jbyWrIhOzO7ijTRRJpdqEAx1gl/z0J+AA/qJzYJ4f1usDDQ9DsvccYgZ1edaKICF/+iq5Xnd9f/+yCxLdTTiJV57ZvBDjcJ7/7EfBhOMNJ3skQoaXM3rtXsfbxWYHlLWh8xUnwHMsi7cJglkpbU56H/QsgAHilqGGt6E4m3WYFULj3rRqmk/5MYarsfyK/ip4mfGlK3A2pI1H0Fa1PTd/m/pouActTlMwR9OYRtFQoo068i6OjUWeo4Ca3bnB33Kpzr9E9xsjA6wZyoXFa+I+vkPEwK1T8olUCLdUdpCf8AyqHEjdqjXrGzLMYrfc3S9m740g9dQAAA==",
+            "forma": "t"
           },
           {
-            "titulo": "O saibro",
-            "texto": "O laranja do saibro domina o filme. Na fala, uma atleta conta como levou o irmão mais novo para o tênis e como o treino virou rotina.",
-            "frames": [
-              {
-                "src": "media/live-tenis/saibro-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAADQBwCdASoYACsAPu1uqk+ppqOiKrgMATAdiWQArDNig4Utj7pHsNVSIMZeMFoFACW7qWzRwaHn66jbr2H805JcbSAQLOYy2AD+2aUCrB7Ixi69r9/Wd9T77B6cMjh4aByzgOKgQdPnvq9d+WUTvy4YKklp1cd1USJE5edp+tCm4q5Ee7sSCHn0VKkzx4BiRnuKzcZ+bgyLbHgXDpDwuJySDMe8to9tBPUKZXVx6uuMlpTRcEqbhehS9Ntd+J2dxR1nhBUiBjORDOH6ZLiBkBr0eB6IlBZUaEojPk1aeu4dCRke2FDocoWfXBadRDgmNBJ0cvAoqlML5xPlbjydvA+U42M+8Z9P/IMDmSpCf75mGeawxhGcfc8y08XoUiEJc4GrO+K/UrE5GvJ+tL/OFaCbXRc+YrlhXrKw/Ngx0wsgqygA"
-              },
-              {
-                "src": "media/live-tenis/saibro-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAADwBgCdASoYACsAPu1krU2ppaSiKqwBMB2JZACuT7M4SnVAT6fYvV4z3LoERnf4nUyZaUM7qtserBZNJf04+irgAP4hmymwPf/+/WLvM/W8UyECTdINMF4C24D+ycabkysQbo6iCe/cCsbsgvq1Ut4XVCptsdksuQ20+a75yTXlDie0V885AE90aDoNHlnavctZ7e52bShV/nwOOjs1TAdCtPMHzNokj+TAHjxFHz7h50P3FMIVBmJL74+xm3uuLnB9afGrxZtC7imW3oSL2VZnyAf1KXmMrT5OBBiMqTwOzVQhT36OKFzHmZjp2QWj8i+gEqWRPJaxmynZLtf2cf9WOcepXOQyJ8+nXI9AAMkkYlwglGlBBxgL0guAjlsTwDjU5xzrh5gvR6xylAA="
-              },
-              {
-                "src": "media/live-tenis/saibro-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRi4BAABXRUJQVlA4ICIBAAAwBwCdASoYACsAPu1uqlEppqOiqrgKATAdiWwAnTM0RyBAATix3ZqBaX6jbyWrIhOzO7ijTRRJpdqEAx1gl/z0J+AA/qJzYJ4f1usDDQ9DsvccYgZ1edaKICF/+iq5Xnd9f/+yCxLdTTiJV57ZvBDjcJ7/7EfBhOMNJ3skQoaXM3rtXsfbxWYHlLWh8xUnwHMsi7cJglkpbU56H/QsgAHilqGGt6E4m3WYFULj3rRqmk/5MYarsfyK/ip4mfGlK3A2pI1H0Fa1PTd/m/pouActTlMwR9OYRtFQoo068i6OjUWeo4Ca3bnB33Kpzr9E9xsjA6wZyoXFa+I+vkPEwK1T8olUCLdUdpCf8AyqHEjdqjXrGzLMYrfc3S9m740g9dQAAA=="
-              },
-              {
-                "src": "media/live-tenis/saibro-4",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRigBAABXRUJQVlA4IBwBAADwBwCdASoYACsAPu1sqlAppiOiqrgMATAdiWgAvntPegwnynyS0TeFiIPauqpIyGg6I2KV32xv9R6Oiy5mR/rik4cHWif/Y+AA/iCL9A2vi5PvCAGaf1gpRetCEwoZzt4twLwEemdOGt/Thc85V+yc9W6kv3ZFciUuyOdHcBp25q9N13WWuiK+P3znYI75ugwK1x3uLDt7zWk5A6K9MAG2TMvk265MXw+XHqw5gdLmy4WIkJJrLh6ctalPYoMCQXOC83+BpqZONxF9hpUJbLF7TgzsfRO1E9JxhQUyfKFSfiT3mQq+0YTrUaiqT/nMv1NxEz9PCWREI/f0jVU9FRSByCjdgPvGNzn0kPaED5Ow3EF0e/P3nDIHNseAAA=="
-              },
-              {
-                "src": "media/live-tenis/saibro-5",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwBwCdASoYACsAPu1iqFAppSOisBVaqTAdiWoAnTlBUf5AkLUf8Coa/CU6bsuy96qJkaixYAqAWwzfJlzqA8mHEGAA/r3S1u7XTkdCOvIEXfFrUcvLl576tw709wVyc7pzjY45hSoxZom3GONGg7m3cC6QKEubHgQEcmNEpypaJnpMdCQv49T8Xk70gBJJ1GkTmdTxQvS0+aKH+aiRmlOiyzV/79bCNMa+A7tzebmVgiCaAXWLZuUjldehzXCJ7H7/KnfCYbj1Q3r/jy5KGmekOx7Ny+18hLq1WAzb+7+xnffa46VjRFNwdOirCpdWXwZNTCGCgytX6th8/l2TtDGt53pqgRgsW6X59o+AAAA="
-              },
-              {
-                "src": "media/live-tenis/saibro-6",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABwBwCdASoYACsAPu1oqVAppaOiqqoBMB2JQBYj7Hh6V/ANDNSqt5VxXrkGriwGUX8ycmekMz3JA2fg/nEAdxTGrIiuAAD+C8PsNxi0+bfVnW5r4htsPJ8wA6LXS+bPPjccyO4yi6y88f07/sgQ8E6XRYtkOQdih/uUdphpG1k+CE/mww1IhaaXrn99u8U9YTUKFayYQUZNtumJ1YCk3Rtp+/h64NhTj+CApFlWExO9Q2Agfz2fz24xx/vIGi0HOjgEABYerLJgnd0GY2Y/Iffq5IomHwomLRgZq0WRd66uMNxfxMRkwAAA"
-              },
-              {
-                "src": "media/live-tenis/saibro-7",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAABQBwCdASoYACsAPu1gp04ppSMiMBqqqTAdiWIArlWN1su/8vDs3CFXhwijjzmr4R0xNKmC/worzzsNWWwJKrxx0PMAAP6exi9XvLLYgkVQ5hDGfR6rgO9c0lQgaLTMmWzvHPXoiyJx6N9dhpumfoDYLjgDlkJMxSKxMdA7Ifob2Gips9hcCjJjuyNuS/8VPIvmH3gg4NZmtImIbsjtqIqD6gFnwY/ABJBaGl1odT+uMG86NWmUX72+mBsHgSgNGMKvuyMwKkbScHd5brm92P6TO/5jciTzp0DYPhI7job7SUhu7rnv1yETgBfVw1PLhbqrtkGNeF4eJkM6TuS1G4lUiMmrBmJCTyW+98o11upP85SeTXq05lpD4+PcxowwK3uO+zC0a1IHrgAA"
-              }
-            ]
+            "src": "media/live-tenis/arena",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRkABAABXRUJQVlA4IDQBAACwBwCdASoYACsAPu1wslKppiSipWmZMB2JagCdM0XzRK0A9dbUWUck5o0IXuFxgAbc9idttuyx8+WoZ2/kAvwKeeVHHbAAAP7jU6udXssNl3eQly0tCtLSFWlWbG2ykTyJFA1RTkn2r7sAjY3GvpVeRJR7chslXCWKblj+RSguV6QVj8oNMQbw60Zj54A19NPzi+Uu6WghWFTQRmg6hMEqVeRgcJOjaiq6yX7QR/gN9AHYQpwtReK8myOj7rKBnNQZIwWC4V1pfZFW/QO+TGi9TS1uVYnqwdE2oZnoP7MQ5oKrvRAqqU6/xnZE/lUPpbRXk2aJzVDPVmkzqRkOG6sxrF9yIF3OdZkSXHunqlX44Sd9pBaKLHSDnaVtYABzc2lG0Y6UG4yurCtU+w7HHdDT32fAAA==",
+            "forma": "w"
           },
           {
-            "titulo": "A pista",
-            "texto": "A corrida entra no azul da pista de atletismo, mudando a paleta e o ritmo.",
-            "frames": [
-              {
-                "src": "media/live-tenis/pista-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoYACsAPulipU2pJaOiNVgIASAdCWMAzfwSRG7GUEH1DtM9/zQL6zm24bXdcgF3wGirIqAA999PjSY8LKvgioABd6UAjeXT8DZ8v3OnqCpiAH9+JyR09kw3zfOK10I8VQFsJTIVL7Iw9vmfRJL5tcVeSjmE3IWsOHPyMsEDXNDv/U3fGyEezCrU/iAcx+GVTqBED/OEXzh896aqQ50sAKSUSC9RKd3vLUJvsOucuXYl84ldr2W5QAAA"
-              },
-              {
-                "src": "media/live-tenis/pista-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYACsAPuVipU2pLyOiNVgIAeAciUAWo25IOY3VJw1w8gTP+H4GPXEXL91yGAD9HGw8HnqD40VJuiKukBmfB6WLthJapLP/1dQmdfZePmh7p8AZR5a4Nf5ATtnjxJc6gBkRVUJBK/3j7L9+n7I3Ph30PPjmsA1F1uITMgthVpvxPC32A+vprTC0Zo1nMy75lM8H48nKoby1g4AA"
-              },
-              {
-                "src": "media/live-tenis/pista-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAACQCACdASoYACsAPu1mrk+ppSSiJWzJMB2JbACnQ9YT/Z7PTK2wUFvmliXduSjrMCv5p8AbCbSnT9/i6GjsuhHwJf6lUEfdAEk/EMARsAD+8Yid20t7ju11osgE00BXMCFy0wqtglrBZfjY5vuwp3/WmRch60+uMXuDNwNvwH7rDHPErX1fscKs2ZqC+8dM/5Uemie/Zj2ECMEVfXni4WFIV4FfhVxKZ9EVoZyDx9nPs/Z2Uy3YXstXNl38yhLs70NKecMOJjjYP9Gp6nRf2b/oTy26w+qgx3gR2w8yUikbuPsoY9TMd9ePszZBdpkae5jfJwT2Y831XUv2H0jzW0BniTKc0/aW77gbH0/trikdrsw1lS/cYGkSp6IIeZbssOqUcfew4SNyLEdN4wyXC1vSMpowrYbos58+bCpvSCrqB6aL/8iARolUm33hZhD2gXcGm4IOurI1Psg0bBSu6AAA"
-              }
-            ]
+            "src": "media/live-tenis/bola",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoYACsAPu1gqlAppS0isBVaqaAdiWIAtvumREflBe26w3kuf3kPoPpN4mFGmnvF+MRwAP7wV0lqvqbh0D9u8M0csAaK8QYSmvj+Outv5YkL/rL3d/2BtlpflnBAKsD0Yx1dp9z+70proKbHE5mxpUR3n9OlenskcjYnP0kJ0AB+wf+gwHQAE7FRdT+o5LZwXewib/EjQyutILnbjPcQ28qlAfS6d8BknAAAAA==",
+            "forma": "s"
           },
           {
-            "titulo": "Os retratos",
-            "texto": "Retratos e detalhes de produto fecham o filme.",
-            "frames": [
-              {
-                "src": "media/live-tenis/retrato",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBwCdASoYACsAPu1cp06ppKMiNVQMATAdiWYAvfFchU/+jLSaoXNsQ1DdUu/sUprse5o2/ejr2QstHFCQqkipfCAA/veyPCLDRQJns7C9TLCYXpkxYcjj55Ba3jWL5hc//fcYV0l3uhvRCEeC4hn4budILIIhzrLxIyGV2WzHfXC54RY7rQY2lV7WKsIkrj/3iIHA/E8G5M98PmeJWWWF6KbsBhQhQNIbdnCH+NPR/Q0Co3HqU+UeR4gtpz6Jix/0/lgQ6OtiTapQxzKav0RgvHFMAZLJEQSgHF9HwvO5tKB2zwAAAA=="
-              },
-              {
-                "src": "media/live-tenis/retrato-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADQBgCdASoYACsAPu1wrVKppiQipWsxMB2JQBb3Bc3VNCfBrjqHf/xgHd5Vx+ue0i/5+7Zv3w2TCls/AQtsXEAA/uRqm0oGWgwrbkeAZY9OWAM232TyMMonl1SeoddHcvCEXS7DCjkDwPcKD4RJf281oSpM+fZqigKXOvqbrU09/q6Y9CZXJoTLybAKKMw0cjlt/sEsrcBJ+bm80IdY2FjwvfOEs+UWavp0FNkgMNKELUDwVQqkendtg2mBX0PzaJkyZJr1ATmrBLKXAMSCsDPOJFxDcEq64yQu+vwp5Poss0SCh7rK9/t6hT+UM+FGakGKk9U1nDUnc5FolW0Dql40pahGpoAA"
-              },
-              {
-                "src": "media/live-tenis/retrato-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASoYACsAPu1gq02ppaQiMBqqqTAdiWcA0MwUP4tG/9OsgNbieNl5sYeQpBBAAAD+0T5szVXGNVCWtzfbkA7iqyM/dRio0AJPajUvl+2W6lATUJailJElpucfG1X/b1oYX4F84fBawiZg8AAA"
-              },
-              {
-                "src": "media/live-tenis/quadra-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABwBgCdASoYACsAPu1iqE2ppaOiKq35MB2JQBWGcUA5QlkmsBjaPi+CWNTGTKwuriLHnkplLOLthBsSMAAA/InCrYA7LHuX4txDXclF93mr72zd/IjaCMAj8e/jSmucwSpIJuL8ENp1Cg1cujAh86EbbhcSDGGAWWEqDnEBcUjHAg2nVrLW9g7WrVgrKuOM476s3oc2jAyw7CrRuiPAWtdbfJhIG/ph41Auiq/vfgXgUogde/nA0BYA6agpLGZcOO6jspKTwWVVzAEL74x/tCxLJKJL0AY96CnObmxVlNdG1IeCdCaGKoCWpnsKJjuup2U/a7G3zkEegao1k/MoHRrylaYQAAAA"
-              },
-              {
-                "src": "media/live-tenis/quadra-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4IFwBAADQBwCdASoYACsAPu1wrVIppiQipWsxMB2JZgC7M0+EX+wa3Zbj1m92wEyp9KuxdE9n6uJE35A+U9cipZ7jSIUyQMLwmYs6cAD+9p8FcC0rseTeafQ2hESOXZtfNb7VDT9ZkWA80rWkO8ab4hsfCpQUz9cWk6vqrFgExMykZtNiCk12bu5MANwLqURLPi+yakrgKreIxABzxmr/a8qrRIwe6Nqpqm0N8t+0dgOzpc1M23CDquiu8kp9SscgawBdkfBwm6bRZUGI8qtyrcuLDOuQHXwy0m7KRwKz283ayX0jQqVK396j4EvKCdcemAHya9wIOl+BZDj9u2BIXhevk41iMfrOfX9XYelIli8BjGL7AIovJeOSrpw2+iiR18fvAyXK5Kv6ek0xdV5Xh3aFWhgmjOZcg8LBHOl4Y5+m5aUnnLfhBOJz+Jlk85VnK1OTHI8J+a/OSnx6/5CAAAA="
-              },
-              {
-                "src": "media/live-tenis/tenis-pe",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBgCdASoYACsAPu1eq02ppKQiMBVdUTAdiWcAz6BdbmT492NRp7Y7vIt+wfpXENSrNqaBR2GvoAAA/vnEOuRiWzO/b5b1+q6tJGcov2FE2GWJVD0SvUFwIWIEnRtMFGZwQOA4XUzGeFmkciKVrHg/+M0jeLFtVS0vzx1O/I2zqaXKuvCdqQAA"
-              }
-            ]
+            "src": "media/live-tenis/perfil",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACwBgCdASoYACsAPu1gqU2ppSOiMBVdUTAdiWYAnTLyASQ/Vc3ESEfNvEqs5cRjwu9q2mxRcpde6URZ+eKaAAD+W8WsSJG1H6eRHlAlezlT1DCO1Is1uLPSDZr8NJCIR6rr6CuacWUNkDeClsEqoSoEr2flYGd3Dag7qBSo7a+sHaw5vauAvheGQ0Wd62kynDCyQhEmg6zwAVziArMrC5OQplgiPOcZM2WkE7uLwkGP+hqCCnRohtgYHfbCnfrx7Jo/BmyZAfOn+vx2kxssBw3Pv3l3zApXUP4y7drpmdXATUzpmFFmP3Bp4mNTAAAA",
+            "forma": "s"
+          },
+          {
+            "src": "media/live-tenis/saibro-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAADQBwCdASoYACsAPu1uqk+ppqOiKrgMATAdiWQArDNig4Utj7pHsNVSIMZeMFoFACW7qWzRwaHn66jbr2H805JcbSAQLOYy2AD+2aUCrB7Ixi69r9/Wd9T77B6cMjh4aByzgOKgQdPnvq9d+WUTvy4YKklp1cd1USJE5edp+tCm4q5Ee7sSCHn0VKkzx4BiRnuKzcZ+bgyLbHgXDpDwuJySDMe8to9tBPUKZXVx6uuMlpTRcEqbhehS9Ntd+J2dxR1nhBUiBjORDOH6ZLiBkBr0eB6IlBZUaEojPk1aeu4dCRke2FDocoWfXBadRDgmNBJ0cvAoqlML5xPlbjydvA+U42M+8Z9P/IMDmSpCf75mGeawxhGcfc8y08XoUiEJc4GrO+K/UrE5GvJ+tL/OFaCbXRc+YrlhXrKw/Ngx0wsgqygA",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/saibro-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAADwBgCdASoYACsAPu1krU2ppaSiKqwBMB2JZACuT7M4SnVAT6fYvV4z3LoERnf4nUyZaUM7qtserBZNJf04+irgAP4hmymwPf/+/WLvM/W8UyECTdINMF4C24D+ycabkysQbo6iCe/cCsbsgvq1Ut4XVCptsdksuQ20+a75yTXlDie0V885AE90aDoNHlnavctZ7e52bShV/nwOOjs1TAdCtPMHzNokj+TAHjxFHz7h50P3FMIVBmJL74+xm3uuLnB9afGrxZtC7imW3oSL2VZnyAf1KXmMrT5OBBiMqTwOzVQhT36OKFzHmZjp2QWj8i+gEqWRPJaxmynZLtf2cf9WOcepXOQyJ8+nXI9AAMkkYlwglGlBBxgL0guAjlsTwDjU5xzrh5gvR6xylAA=",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/quadra-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABwBgCdASoYACsAPu1iqE2ppaOiKq35MB2JQBWGcUA5QlkmsBjaPi+CWNTGTKwuriLHnkplLOLthBsSMAAA/InCrYA7LHuX4txDXclF93mr72zd/IjaCMAj8e/jSmucwSpIJuL8ENp1Cg1cujAh86EbbhcSDGGAWWEqDnEBcUjHAg2nVrLW9g7WrVgrKuOM476s3oc2jAyw7CrRuiPAWtdbfJhIG/ph41Auiq/vfgXgUogde/nA0BYA6agpLGZcOO6jspKTwWVVzAEL74x/tCxLJKJL0AY96CnObmxVlNdG1IeCdCaGKoCWpnsKJjuup2U/a7G3zkEegao1k/MoHRrylaYQAAAA",
+            "forma": "p"
+          },
+          {
+            "src": "media/live-tenis/saibro-4",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRigBAABXRUJQVlA4IBwBAADwBwCdASoYACsAPu1sqlAppiOiqrgMATAdiWgAvntPegwnynyS0TeFiIPauqpIyGg6I2KV32xv9R6Oiy5mR/rik4cHWif/Y+AA/iCL9A2vi5PvCAGaf1gpRetCEwoZzt4twLwEemdOGt/Thc85V+yc9W6kv3ZFciUuyOdHcBp25q9N13WWuiK+P3znYI75ugwK1x3uLDt7zWk5A6K9MAG2TMvk265MXw+XHqw5gdLmy4WIkJJrLh6ctalPYoMCQXOC83+BpqZONxF9hpUJbLF7TgzsfRO1E9JxhQUyfKFSfiT3mQq+0YTrUaiqT/nMv1NxEz9PCWREI/f0jVU9FRSByCjdgPvGNzn0kPaED5Ow3EF0e/P3nDIHNseAAA==",
+            "forma": "t"
+          },
+          {
+            "src": "media/live-tenis/saibro-5",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAAAwBwCdASoYACsAPu1iqFAppSOisBVaqTAdiWoAnTlBUf5AkLUf8Coa/CU6bsuy96qJkaixYAqAWwzfJlzqA8mHEGAA/r3S1u7XTkdCOvIEXfFrUcvLl576tw709wVyc7pzjY45hSoxZom3GONGg7m3cC6QKEubHgQEcmNEpypaJnpMdCQv49T8Xk70gBJJ1GkTmdTxQvS0+aKH+aiRmlOiyzV/79bCNMa+A7tzebmVgiCaAXWLZuUjldehzXCJ7H7/KnfCYbj1Q3r/jy5KGmekOx7Ny+18hLq1WAzb+7+xnffa46VjRFNwdOirCpdWXwZNTCGCgytX6th8/l2TtDGt53pqgRgsW6X59o+AAAA=",
+            "forma": "t"
+          },
+          {
+            "src": "media/live-tenis/pista-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoYACsAPulipU2pJaOiNVgIASAdCWMAzfwSRG7GUEH1DtM9/zQL6zm24bXdcgF3wGirIqAA999PjSY8LKvgioABd6UAjeXT8DZ8v3OnqCpiAH9+JyR09kw3zfOK10I8VQFsJTIVL7Iw9vmfRJL5tcVeSjmE3IWsOHPyMsEDXNDv/U3fGyEezCrU/iAcx+GVTqBED/OEXzh896aqQ50sAKSUSC9RKd3vLUJvsOucuXYl84ldr2W5QAAA",
+            "forma": "t"
+          },
+          {
+            "src": "media/live-tenis/retrato",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBwCdASoYACsAPu1cp06ppKMiNVQMATAdiWYAvfFchU/+jLSaoXNsQ1DdUu/sUprse5o2/ejr2QstHFCQqkipfCAA/veyPCLDRQJns7C9TLCYXpkxYcjj55Ba3jWL5hc//fcYV0l3uhvRCEeC4hn4budILIIhzrLxIyGV2WzHfXC54RY7rQY2lV7WKsIkrj/3iIHA/E8G5M98PmeJWWWF6KbsBhQhQNIbdnCH+NPR/Q0Co3HqU+UeR4gtpz6Jix/0/lgQ6OtiTapQxzKav0RgvHFMAZLJEQSgHF9HwvO5tKB2zwAAAA==",
+            "forma": "t"
+          },
+          {
+            "src": "media/live-tenis/saibro-6",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABwBwCdASoYACsAPu1oqVAppaOiqqoBMB2JQBYj7Hh6V/ANDNSqt5VxXrkGriwGUX8ycmekMz3JA2fg/nEAdxTGrIiuAAD+C8PsNxi0+bfVnW5r4htsPJ8wA6LXS+bPPjccyO4yi6y88f07/sgQ8E6XRYtkOQdih/uUdphpG1k+CE/mww1IhaaXrn99u8U9YTUKFayYQUZNtumJ1YCk3Rtp+/h64NhTj+CApFlWExO9Q2Agfz2fz24xx/vIGi0HOjgEABYerLJgnd0GY2Y/Iffq5IomHwomLRgZq0WRd66uMNxfxMRkwAAA",
+            "forma": "w"
+          },
+          {
+            "src": "media/live-tenis/pista-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoYACsAPuVipU2pLyOiNVgIAeAciUAWo25IOY3VJw1w8gTP+H4GPXEXL91yGAD9HGw8HnqD40VJuiKukBmfB6WLthJapLP/1dQmdfZePmh7p8AZR5a4Nf5ATtnjxJc6gBkRVUJBK/3j7L9+n7I3Ph30PPjmsA1F1uITMgthVpvxPC32A+vprTC0Zo1nMy75lM8H48nKoby1g4AA",
+            "forma": "s"
+          },
+          {
+            "src": "media/live-tenis/tenis-pe",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBgCdASoYACsAPu1eq02ppKQiMBVdUTAdiWcAz6BdbmT492NRp7Y7vIt+wfpXENSrNqaBR2GvoAAA/vnEOuRiWzO/b5b1+q6tJGcov2FE2GWJVD0SvUFwIWIEnRtMFGZwQOA4XUzGeFmkciKVrHg/+M0jeLFtVS0vzx1O/I2zqaXKuvCdqQAA",
+            "forma": "s"
+          },
+          {
+            "src": "media/live-tenis/saibro-7",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAABQBwCdASoYACsAPu1gp04ppSMiMBqqqTAdiWIArlWN1su/8vDs3CFXhwijjzmr4R0xNKmC/worzzsNWWwJKrxx0PMAAP6exi9XvLLYgkVQ5hDGfR6rgO9c0lQgaLTMmWzvHPXoiyJx6N9dhpumfoDYLjgDlkJMxSKxMdA7Ifob2Gips9hcCjJjuyNuS/8VPIvmH3gg4NZmtImIbsjtqIqD6gFnwY/ABJBaGl1odT+uMG86NWmUX72+mBsHgSgNGMKvuyMwKkbScHd5brm92P6TO/5jciTzp0DYPhI7job7SUhu7rnv1yETgBfVw1PLhbqrtkGNeF4eJkM6TuS1G4lUiMmrBmJCTyW+98o11upP85SeTXq05lpD4+PcxowwK3uO+zC0a1IHrgAA",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/quadra-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4IFwBAADQBwCdASoYACsAPu1wrVIppiQipWsxMB2JZgC7M0+EX+wa3Zbj1m92wEyp9KuxdE9n6uJE35A+U9cipZ7jSIUyQMLwmYs6cAD+9p8FcC0rseTeafQ2hESOXZtfNb7VDT9ZkWA80rWkO8ab4hsfCpQUz9cWk6vqrFgExMykZtNiCk12bu5MANwLqURLPi+yakrgKreIxABzxmr/a8qrRIwe6Nqpqm0N8t+0dgOzpc1M23CDquiu8kp9SscgawBdkfBwm6bRZUGI8qtyrcuLDOuQHXwy0m7KRwKz283ayX0jQqVK396j4EvKCdcemAHya9wIOl+BZDj9u2BIXhevk41iMfrOfX9XYelIli8BjGL7AIovJeOSrpw2+iiR18fvAyXK5Kv6ek0xdV5Xh3aFWhgmjOZcg8LBHOl4Y5+m5aUnnLfhBOJz+Jlk85VnK1OTHI8J+a/OSnx6/5CAAAA=",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/pista-3",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRmwBAABXRUJQVlA4IGABAACQCACdASoYACsAPu1mrk+ppSSiJWzJMB2JbACnQ9YT/Z7PTK2wUFvmliXduSjrMCv5p8AbCbSnT9/i6GjsuhHwJf6lUEfdAEk/EMARsAD+8Yid20t7ju11osgE00BXMCFy0wqtglrBZfjY5vuwp3/WmRch60+uMXuDNwNvwH7rDHPErX1fscKs2ZqC+8dM/5Uemie/Zj2ECMEVfXni4WFIV4FfhVxKZ9EVoZyDx9nPs/Z2Uy3YXstXNl38yhLs70NKecMOJjjYP9Gp6nRf2b/oTy26w+qgx3gR2w8yUikbuPsoY9TMd9ePszZBdpkae5jfJwT2Y831XUv2H0jzW0BniTKc0/aW77gbH0/trikdrsw1lS/cYGkSp6IIeZbssOqUcfew4SNyLEdN4wyXC1vSMpowrYbos58+bCpvSCrqB6aL/8iARolUm33hZhD2gXcGm4IOurI1Psg0bBSu6AAA",
+            "forma": "p"
+          },
+          {
+            "src": "media/live-tenis/retrato-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADQBgCdASoYACsAPu1wrVKppiQipWsxMB2JQBb3Bc3VNCfBrjqHf/xgHd5Vx+ue0i/5+7Zv3w2TCls/AQtsXEAA/uRqm0oGWgwrbkeAZY9OWAM232TyMMonl1SeoddHcvCEXS7DCjkDwPcKD4RJf281oSpM+fZqigKXOvqbrU09/q6Y9CZXJoTLybAKKMw0cjlt/sEsrcBJ+bm80IdY2FjwvfOEs+UWavp0FNkgMNKELUDwVQqkendtg2mBX0PzaJkyZJr1ATmrBLKXAMSCsDPOJFxDcEq64yQu+vwp5Poss0SCh7rK9/t6hT+UM+FGakGKk9U1nDUnc5FolW0Dql40pahGpoAA",
+            "forma": "m"
+          },
+          {
+            "src": "media/live-tenis/retrato-3",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASoYACsAPu1gq02ppaQiMBqqqTAdiWcA0MwUP4tG/9OsgNbieNl5sYeQpBBAAAD+0T5szVXGNVCWtzfbkA7iqyM/dRio0AJPajUvl+2W6lATUJailJElpucfG1X/b1oYX4F84fBawiZg8AAA",
+            "forma": "m"
           }
         ]
       }
@@ -922,259 +838,146 @@
       "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAACQBwCdASoYACsAPt1ap02opSOiMA1REBuJaACdM1j200otvf8IDDDAccAjH0MwuyO92va3sYbAhDtG2IPzINwzTAGvVmQA/hSesTZkbP8oGP5r26piYKPBBANRaB6jPoz9eHndsWPzoZ2stxkL+cr9WMxnWLtBFB4d+OeNQHnUes1q3//MwrOgDrV7CmuYY8N5vvWI/7d+UpdyM0Ydv513ZvCiaLr5xzwMfo79LR7kOVDmlU2Anp9k+y+dbMmblyNlfZdGI1cSk1YQvHmYHaR0Wp1SyjsQgGwtrOo0a0NmBSrLE5xWKbVoeZd3O8WG5K1sp3xdGMXitl+doiqCoBkvcXvggvwzlVWxwLZWzSFgdf1kqZqmcGoO3GJ8DfNIXQYINAO4kgAAAA=="
     },
     "duracao": "32 s",
-    "resumo": "O jantar de lançamento da Alanis Brand, contado em 32 segundos. Recebi o material captado no evento e montei um filme vertical rápido, com muita coisa acontecendo ao mesmo tempo: convidadas, a mesa, o bar, os pratos e o brinde.",
+    "resumo": "O jantar de lançamento da Alanis Brand em 32 segundos. A ideia foi fazer quem assiste sentir que estava na mesa: cortes rápidos entre as convidadas, o bar, a cozinha e o brinde no final.",
     "blocos": [
       {
-        "tipo": "historia",
-        "titulo": "O filme em frames",
-        "cenas": [
-          {
-            "titulo": "A chegada",
-            "texto": "O filme abre nos lustres e no cardápio, e logo apresenta as convidadas.",
-            "frames": [
-              {
-                "src": "media/alanis-jantar/lustre",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4IDYBAABwBwCdASoYACsAPu1or1KppSQiqrgIATAdiWIAtOwIEeB7e7S1m+wex9NIomLAHC22ScjZe+WFZq+/moye4MX12K9JAAD++b0SH/B0BMH6ecP5/aPEG3vWlp5j9hm7826007WzE5tZ+bWSVLWK7f8W8G8X+QvTINtMegWLI8AZK9O23C907lTdRmc+QENaRmMga8Rdx2gEhjHXJK7wPgu57p46rUyF1p9TUgE5tus2W+GHeytJIazwocor+fGhsrrlszXuTv7G62ZUPV1733MUf2Ds5jrLPgHT5+UOg1hKwGKx4JZORcXVUWAStiQEyBf1HmLZEIEjFRyXtVd7/xV8P41Jsyr+OszX7a0rJn7k+lUAnryQDoCdCsFDUcB6vEdOCGqpgz1t72uRXcF1QMZHg702AAAA"
-              },
-              {
-                "src": "media/alanis-jantar/menu",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAAAQBwCdASoYACsAPu1kq08ppSOiMBVaqTAdiWgAtSGNvmAQhyuR+1fZurXKhEfMjwEM7uQxKcLh/sHxuta+HOYbAAD+94GyamaSnVRiiTHZyEqknSgeB9jUm/rWvGFnuk+w3O2V6C/L8BluhsrEuP+4DGVF2RwVzKwSIsmvqrP3IFgApvduWP5CzVG78J1NBNSHh9TdI8OeuiDvI9KVrkiw8b2jSEcMaeMMWuCkt9ESW4qjXgDlR8L5bXDds2R/smT13uvHsU4EfHaOjF30DZvkRS06e+hrdCJ8znEV+lTuDPsuLNvnXsHRuJSitept3vNmwBgPtaoLPUWBruL1ExUwAHnuVQAA"
-              },
-              {
-                "src": "media/alanis-jantar/convidadas",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAACwBwCdASoYACsAPu1wrlMppiQipWmZMB2JYgC7MwN9etAXTkEgSzeiuqEG4kYrPVN7yce0RbiGeucv5SApfBK0Z2rk33EgAP73lfhd0bduso8a8I7AdGdAAuefhchn+WoM8sNyCZo9vshPBJ24mti+IWZT7TNWpp+FqnTHWKS3oWerdH5yJebr+597cUgLY3Siu3lQ4ppS28r0uRzFOKL65cBmcB4Bl+D/UYUeb8FWqggNZZtbWc9WBx2EtUMGz3IyCwru/XVDKRO5ztQkd+Xr/fExqMPjyB2rD7iS3chBuRMhYpOzDE4CCwBMCru09AdNzmp211DM6C/ylyj3i/NzZ+jjTtaB9rkGr81G1+7n0sMhkBfdOXddweg+Rc3S7PTraWH5M1WNyI7AGSVDPktj0U7vR9GCclz3WojSmcK4M7UQLfwoiXMQohEoljUjQAAAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/convidada-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABQBwCdASoYACsAPu1uq1GppiOipWzJMB2JbACdM4PB+PiJspJjDzkKi2z3mF7yc5By8ASxpDXKQL6VK5tJ60tjc2tAAP7m+XK1b00+L507VJbtcMcKnvzkHjR7BDb1nsS8jFCzk+5+mv4W6uxZjrfW9pKDQ1BgwqwpGZndzi9By58aCFwUoSbx72n2DDNO43btDGAx0vzrosNf5wPP0DV8tl/Xw1sgAdpC+GGJknjQu5cJgTOLW4SLPXAlsD+0G8sKplEs+BiFOtZPm7ekyQh3dP9nrHrJlwg5Dp7g6MnNkNfOM+TKxS4Io3C8SNe/iQcs+r630Jj356tnRxFIKQFYXgpOLGmlNvRkKAjIkcUcR6L8+JmdCwAd5teuXWIZfhxE/+SxSgQcMoAxDXYAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/convidada-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAACQBwCdASoYACsAPt1ap02opSOiMA1REBuJaACdM1j200otvf8IDDDAccAjH0MwuyO92va3sYbAhDtG2IPzINwzTAGvVmQA/hSesTZkbP8oGP5r26piYKPBBANRaB6jPoz9eHndsWPzoZ2stxkL+cr9WMxnWLtBFB4d+OeNQHnUes1q3//MwrOgDrV7CmuYY8N5vvWI/7d+UpdyM0Ydv513ZvCiaLr5xzwMfo79LR7kOVDmlU2Anp9k+y+dbMmblyNlfZdGI1cSk1YQvHmYHaR0Wp1SyjsQgGwtrOo0a0NmBSrLE5xWKbVoeZd3O8WG5K1sp3xdGMXitl+doiqCoBkvcXvggvwzlVWxwLZWzSFgdf1kqZqmcGoO3GJ8DfNIXQYINAO4kgAAAA=="
-              }
-            ]
-          },
-          {
-            "titulo": "A mesa",
-            "texto": "Planos abertos da mesa comprida e do salão, intercalados com a fala de boas-vindas.",
-            "frames": [
-              {
-                "src": "media/alanis-jantar/mesa-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRogBAABXRUJQVlA4IHwBAABQCACdASoYACsAPu1qp08ppiMiKqwBMB2JZACdISJ7ZS/6l0FAjzEjWtJJavlvfcv5A+ADwuJ89wQBu4k+MBeVziNzd8Q+2NnyxWAA/u9SDXgZ1JBgoRqiUkm2zlN0U1YECHr+Q403YOBH0lSeAahm3VD+6y0EBy6ExXxXEAgwERwRiigI75KZVFZ4dzqd/sXIwtWGlktYmBQj4wQXdKBSjmTruSIhuFZfASojFYEO/n7p4HPY2S9fvmApCSF4nZC+cZxdkAaG1ID5ZyZY65g2CF+AtuW9Sa3Kggy58GlJqzwaWTr8XSionvcqkqWCwKpezIYxwgyby0zrSfTzDhrt1FqIZujPdQK8mPHwBnBGd4sBafxZek7lBRcrmpNpR5wvMrRTfeOV80F41x7JXap6/YOd4Kg+270CY/23OT5kP4/ggBPEDtCq9M3ttMm0p1QmnHTd9exgGJ195LGwg4qEgxZKYWaLEMG5jOR6Bon64TihEY17k6BW8AAAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/mesa-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRoIBAABXRUJQVlA4IHYBAAAwCACdASoYACsAPu1cqE4ppKOiMBqqqTAdiWoAnTKDO+LJNz4Q3PRgzjiKIwO0VqVxo7bFWP3CRSOlgE9C4laugRYobTI9LvJkAAD+0OZQIGiPMSWVWpUhR28A+JmoYZwdMxA9wdUuy80o7TDosJk0bb3X/MaatPZhgdgRpS0J8ov2Ov18FkKAoTK5Z6MGDDwJbqnd056aArwEoj955n/zVNKVqoIFEXriI42i+Wi91l6E/o1tuFToQCZAQfoFkg/BlMvkFBYNVaADdCALbD64yUWJpkkDp6jb2MZdYNtW2aX+f0dSESrE/ZWsWuaGuV2Tp2+CvUWRMpG4zyr1bzMvsOC5cSpHPb0BZGzni4aKWl8Bz4dQsBgU6TENh62BtNjLwZFkjVPWnHkvoo+bHFwjjL5meMSUepNYGrgeDmjnnTpmPnxuBE0RaQu8S7cJ92WvnoKueaM4zkDGTck2TZuS0Pe+oMfkVoiHoBwqvHBxUGGlHV3QAA=="
-              },
-              {
-                "src": "media/alanis-jantar/salao",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAACwBwCdASoYACsAPu1or1CppaQiqrgKATAdiWQArAMdvRM0wbQYyn/Jjzvtycgw+3rpnK489sFFJrYosEydwY9CZ7EnmVoAAP71k5lKWb1CiLHS9SRuHL8LE++C036UyajzntfLLzUVN4/T+wLZllKsjR3uPRJU1m2LWn+TBTUJOFxC5hXNzn3cb7fk7EMMfmrtKcS+damynBr5ua/+hqpxJI6Zae3jt6XnqOz3d1LWqakOXOMkHr6C4dGRDgmV90HKbbghug/LM0Dp5yUnyoPx7S2VHDZ2pd8nqrJIiMSkIAFKF96h4dZ7qE9Y3sQINWaUbJ9iDzmpL1JQswBcjWXyWu0uUMgXqwKJlNrSgQaT4Fa685HaocbY2LQsPURZwIOIK5mVwpH4yfyAYGLcOyOV26Ln6/nSaTEESRikagJSLxqB9/uD+V7nMAA="
-              },
-              {
-                "src": "media/alanis-jantar/fala",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACwBgCdASoYACsAPu1qqE4ppqOiMBVaqTAdiWgAsQ1lHAAD7+kkEKH0lLf7QMZ1+wUcnlyxeU1+QMR7on3QAAD+7Q5UZ1UeHE6IsOHUMXfjj66GeuIHY69RQt1YmkrBo9e3UJaVn1h0HMpkdZyA7F2nFWmowYjXlw4/p5dwUflm5p4xwCZgZVvOI2w95ZYx6bBYpLscU5Wlg/+BX6NkKTJb9DCduJeAOumcCmXbRRFrnYL/EZHqp3GB3JgE6uVA5I4aET5Wi+YaoeJLacqFJs/0Qo9TNDY4Epxknc+nOOlcmfoIHdU7ZhofnuuffL/aWXWmC+0t1mgO/bNXyPaWeRrXdyizoWDDeAiWL6sJ1Ds7p6HNz45AAA=="
-              }
-            ]
-          },
-          {
-            "titulo": "O bar e a cozinha",
-            "texto": "Drinks sendo feitos, pratos montados, detalhes de comida. São esses cortes curtos que dão o ritmo do filme.",
-            "frames": [
-              {
-                "src": "media/alanis-jantar/bar-1",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAAAwBwCdASoYACsAPu1sq1EppaOiqrgKATAdiWgAtvrPP9jjoEc4SnaPq8SYads6h6/cKsfS1Hb5SyFUMXRO+0+sDAAA/vnWpLtGBNUPAlWFTMeUBqOHB8mpGvYFVcAwEshsuRS+i+W+Hl7xdsWitR7nw07vTXSerBPky+5HD+3IRiAqovXKL1DASwbK0aLahNNGr2ZTwzeIqk+9cP+R2KsrBRP1spamx0C/lp2yOZtXzMefefRt6Y0k0sh1B3QgsWIxmNcStYAm72WMCLshfbreDtxTOF4FJh1++CqsM8o6w7pQnjzXT79K4FKBCFHC7BSyYpN7tWnP1rg3mJW/W/4MxTI7RlRaI86eOqccDDkwHMNiZ3KwALkjkuyZ+sRS4Aui3/QuNwIAtwFHzk4tgZM7Ssn1yYAkclrC+rUwxBh5pCpCCS74OmuUfGY4ph4MOfvQqeRG555Q5gAA"
-              },
-              {
-                "src": "media/alanis-jantar/bar-2",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4IFwBAACwBwCdASoYACsAPu1ssFIppaSiqrgIATAdiWwAv2ucw9gCiJKColA/2WzGPkdPr5TqDZb7JQZQOt8dPWWvpArk4ojr+q4AAP751dFLsXAtNRjkpERbhIyc7Aya4XB03E1IePJcfk+/4KrRc0QBXJQD6BCctR+J0QuXVg2MJc1Q5ACq3k45dfoecVHidWX6Z55QopJE7ZXCpVN1grt+o+yndhYxoPbsKFLsqbunYa0N7axh12Thj/KMTwpYW2B8YcnyCz5aikYlcKX80/ZAPsMeNtwhhL0SO+qkeUCBLtexIocs4LRdS6TqzcCSsej2dBTnC/HtkWq+T3dSuDSVJdWGAqrg03JGrN8k2Sl+0pAqfVA1Y1CPt1+bOPSFc9l3O3DsZOGHLrDH5XDTSuN7sywCtVQJTrI8oOOK9Xf1I/pQj15SaPoXjnVHeaBwJZBBJ2SUMYbwj9jIeNxCAAA="
-              },
-              {
-                "src": "media/alanis-jantar/drink",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAACQBgCdASoYACsAPu1ysVOppqQipWgBMB2JZACdMoR9SCQBBcn/EaUAIHc/gwKXcm6/6O/8IZD2iRgXx3MAAMo6LYh2Bku2+BUOrqkCRmWecbatdS0JUqWInn9QTLXLrqLumYfVeYwdu6X+MPR5hLQ5fFtCAvQv2/0kK7hLk+xNCrVaInXgGhGyjCfLm/xI8YyJQYEF9Beu58RT9MipUFrWjYfNZBRef5LF/jykdna0vKbB6KMLSIkjidld7juRsgAn9iAS3Lv/jeMPdyYyk+Mo1WlpsliMTcZ3Ehd1XTzNmmAOE+ItGmLf3DDsJtVGnNbz9d78LpH1xZHMiJ+FqMc+5peGRic+CtAbl1tnFbWT2r/wAAA="
-              },
-              {
-                "src": "media/alanis-jantar/chef",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAAAQCACdASoYACsAPu1srFEppaQipWzJMB2JaACdMoR+KI2+PzOHo/qDd+JrTY8YfUBjsjQX8lG43VkSsrfJKX6pHIAz678ovMGAAP7SJrEh6joljkwt/4F5Mtj1B7uQJnp95wuu8vXXdilzFPONDGkanwbqe6Nb0nlPrN/nqgXW49poOWHEh0GHqAFZBWft7n376yOOOmRGy1GpUbgNe7bDu6pAG4N+5XhCJ47M6ZZ2/ImojEEwId0bnI3+uvL/9/RX9uXZ4DICyAS5hIA6zakZBxexKsPy3ulvOfY3lesq43nXzwzSWL/lrI3FOuWspiOz1NtQhZZM4jsHGRabI8pgO1dnzNiGHGTM31KhDf+5nDCWG8BSXkDcnM7lh9ixoXV/c96IdBtlqYG7Rm/fcr9USeIAZ4Qf9SZQWBDUnzCekAAA"
-              },
-              {
-                "src": "media/alanis-jantar/pratos",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAADwCACdASoYACsAPu1qrVCppaQiqqgBMB2JZgCxHsHCvvOZ4DnzFLaKBdobWC0CFMCKMnEWvkGCNwDzjZhkPWr3MwTTI+Ja1TsUOg1kfl7ouAD+rFffEMh5/YzDwL3yWoz/j+HC2HtzaOzh8yUiKOijdOs/TaLsTOu2m1od2IwU3WASjt/fkz4nZEcOfrFsvTnn/yFHo+cw8A0Lu4if8FuI62BYbUjxZhO3q6sJ0jAOO30kscPK0WLlnJj+W63TwkqasEbgE7NBmPxkhW3SGO4IbeCEWHVg2jHxUQuB/AoKdHUSfNDIWoKkIRNqJ6ESrca1fDLge7Xs3qcYgOKND2pkrKi0l2E4sqpQ+n3HEPRrdFL/67k2OywjeT3lbQ1ejHW63wXg0XgpZPQva2rQ8o8DmadzFnClE4Wa7tG4aJpPtEQp/uKcUbwqWGyOCtdJdbLWbxi2O8MLC0ot9NpfIOhj9SE33ggpD9ZZ5cFlPrAl8/1S/J+skU/serm0puPxC4DMjFJWc5M6pVJ/qgSszshaCOyc+988Lv7Gd6ToNUP2BFRG0roDf285Z724a61HgAA="
-              },
-              {
-                "src": "media/alanis-jantar/servico",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAAAwCACdASoYACsAPu1oqE8ppiOiKrgN+TAdiWwAo/vCqjsTwwUvG3c0FAJ+2nplkVA2yujtVLfdJwW4aqfAQp50jRN8tutT5rStAAD+8hTVLqLFlPbaaBl0VJiharNR+nJZ6uFK/UsqiIU5B1Z6c0EjU9O7dQ1n7Tz8YIgIxwoFpcst1x8iU+0rh7046V2NWYrivyf6V34d4i9Kvvy1l6GsUt6lQIt+UUWS8Ex0fZvnQs988GQpsu6d8Tkwcf/nz5Je8g24y78JNfXea15UwTUp921B32hJu0HdvHj/O6ZcTJIaMKkD63tXB9SF0FzwCB23/792WFlbuFcn0dyhklMDLpazy2HMtx7w6lQ4uvlsCMKhlxDCijlG62qsewzGuVhBfGsmpe2Wzahkyy1468KDbAMr3Cp6KBhK9YFGhacNgHL13EZGbARRMgQO83sgAAA="
-              },
-              {
-                "src": "media/alanis-jantar/detalhe-prato",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACQBQCdASoYACsAPuVYp02pJKOiNVgMASAciWQAtulXAfjN4jGleG3smFvhTyCVmlURnppdAAD+9W9r65NuKmhlAxgZ8b9+rbZ9BimIgtXuQbdPEO2aDhm3NIIMGada6GAIexuXrXjlCyig6C5ert0OngvTuot+Z2xW6Q7RJVUemXCT7ueWeePWFVOCfHP0636NVYAzfiKNcpMdbfXW0/SKmTSScHit+CB+HR/WCdO8lRMd0mlAc1bD88l37UssOHkGxzHyVLQOdnBcMRPcciiJwg4Vmdl5emC58Is5HtlUglAA"
-              }
-            ]
-          },
-          {
-            "titulo": "O brinde",
-            "texto": "O fim vem com as taças no alto, fechando a noite.",
-            "frames": [
-              {
-                "src": "media/alanis-jantar/convidada-3",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAAAQBwCdASoYACsAPuFeo02opSMiNVv4ARAcCWoAry09OswGZxHX1JLk3WBPoKxXGrlORLaN3CHD2I0lr0sL2UB34AD+zO2Ogya1YONIIhs0a9KQomcwGF/JZL5q/G14KDh++3xvTz7TX19Vtd8VxTaNWF6+LrRwGh1gAojuvpBf+xBt44c7NcXSrUxvHEnnjwTnBmzPTDBKYyuoojFHVAmuj4pcIK/Cq79OxQTs/VKflfq0JX9xyBqTmTGL5EXMHyJGgvus2u68S3dE3FxLTp6j8x7gv8lB/HyFr30qq6B1uJMwgvbHEBsZQNz635Lj0Y7ApwsDa/kV1IJRtBQI6VEMxVafbdFMKCfoIyD+cOaS8tod5JQNKrMYHDnKdBJ5IbJ6R4iLgAA="
-              },
-              {
-                "src": "media/alanis-jantar/brinde",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRpIBAABXRUJQVlA4IIYBAACQBwCdASoYACsAPu1irFAppSQiqrgMATAdiWYAnTMYJcMZTuy+lv+L6WT6xQZlHZ+cUgApcdnzQJILg3aZ59yB1Y5kiAAA/tztToSy+8cSGZvGfA0Z+RpL/bYPF++5hVYc7b1wkZc1wTa+Fl821Xnpxb7Q2SdMp65LRVcAUWBjyh7y/z/dpSpxKyh1Bz7uKqZnzaUgd/oZfjjh9Gb5nWLEacztofqLb+3RfI44Pf03w+mRsg/DjON8r6fgSTRi2LXtctPzr7+ACkI4GtBCj42eVlm/LmiQCApTzVONeck/9kNHFZfZ+LPygoVXHxUsQmLC9rqpGvfvYm5ElZOKIrNfqVTWscxl+Y4H1VsRqd74PSfgagIEMow97cxFUKWmgOc1G5W2KCsz6qvqdflTjygD3d/dUN67GqLO8SPnIQGodRtj2FW/sqMCAOaiEAv9T5m2BesAQElLoV1zBKFizeryrW1W5AfZbx+MFCj/uT6BUpWyJUbFWouJf7C7cCkiJFchewCIWAA="
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "tipo": "texto",
-        "titulo": "A edição",
-        "texto": "Não fiz a captação: meu trabalho foi transformar o material do evento em 32 segundos. A montagem alterna planos abertos e detalhes em cortes rápidos, pra quem assiste sentir que estava lá."
-      },
-      {
-        "tipo": "historia",
-        "titulo": "Os looks",
-        "contagem": "13",
-        "texto": "No mesmo evento, um segundo vídeo apresenta as convidadas e os looks da marca, uma a uma.",
-        "cenas": [
-          {
-            "rotulo": "Alanis Brand",
-            "titulo": "Desfile das convidadas",
-            "texto": "Cada convidada com seu look, no mesmo enquadramento, com a cidade à noite ao fundo.",
-            "frames": [
-              {
-                "src": "media/alanis-jantar/look-01",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAABQBgCdASoYACsAPu1krU6ppSSiMBVaqTAdiWYAvYtkARvEx3lB5p7xs1R2SSZuhvaVIiSq9ygoeo7qwAD+7wUWCwkRpjwsp+5QgnN94l5ry+1DE4G1A8RmhQdTboOQgaKczbvDMlnWCu9+ZRFEPqcMuLxswMbq2Da2RzMJjLkZG0itQlJ8ug/fIoC8xzuqB9rkIAWNkJrwWEuk/oXeXxuGVjQa2Mlx0kjvJY/xJqFvMV5fRRSAx4wFrnbyIr7eHyaj+AtX7OIGJhc/lqqSNQZKBzLV3BY7ssIna5mkN7y0QECi+GXLnIaZ/ZgrOCjjU2oAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-02",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASoYACsAPu1urlIppiQiqrgIATAdiWIAsR+KAIZp+ypNURMMNNdy/uQ2u2muacIvwAAA/undd25kqaouJMqwlY5HsPpWXeMppPjnhYSSaijq3D0G254qwQpWEdTCxMAR1twjbTs9wfvgVAkG22tJEIwP8k8dFWNn8kg+jFAO0tgIwoPxleVvRXOVXkPJhGyX6UGfsqo5d8S3WBy7vaYujc0Z+0Ht9Hxki+RBxzMLdtBDh7wXir4QHTyfNwiPSZQBXyXC71p/dPkAsQAA"
-              },
-              {
-                "src": "media/alanis-jantar/look-03",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBgCdASoYACsAPulgpk2pJaOiNVQMASAdCWgAqSdyBQBDIT1dLzY+MkBZKpljHysLrNhVBy4OXhrKgAD+7PaK+EcTUw57sKeCAQn3mvl544on1LPurwkqyeYPNiMyeUg/grwIZ8h4hx7SJ+XuncH/WRTmSjhVJiOX5qZldF9DfjRUO4w/fDTvz9VcmnqaVS0bu0rF9TY+zSawIPdQAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-04",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAABQBgCdASoYACsAPu1or1IppSQiqrgIATAdiUAWdmmIIy54l0Q3nTsVGmGyadC0kgcb3RWiTE9UDibKAAD+7H4fmqI0TdE3Rkdz1UdX/1COrUvY1Ivx8rYvrF1XlGYJfjFXlVfpPRMKyHAzbIZGszxBQ9rPO/UkGiHhRXzEwJbjfqL1W3CQfBC0UvqPmFYSC1Eu6NCgQDYZ6pllWNHq7jgfqSfG6huOaoKOIh3qtnesr2Y5aiA7z6JEcfwk+8RbgkXhCl0N5ly833L6rIJQRzZsYkkKIwb7mhp58nMdDKOSsjEAAAA="
-              },
-              {
-                "src": "media/alanis-jantar/look-05",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAwBgCdASoYACsAPu1crE4ppKQiKrgN+TAdiUAYUAob8aXKiHSyZp0Itjz6JQwNX6C4NyuMKQd9ce5gAP73drlVq+e00q6xSzufCDWoI3i2++rQ47OuwBP2hr4NkUXiZhtowhYo44I8A+JlwXOgaPemy1B6x2wV01BH96k5kQ5vgEqtSmb8hx0nimh0zWHBzxrmU7tUsZSZg+19S8cx5E5k1IzAr8BEM5k+qy4wzNUpGlqYHpd34ObU5Al9sGMVJKmY6XJ8rneLDkAA"
-              },
-              {
-                "src": "media/alanis-jantar/look-06",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAAAwBgCdASoYACsAPu1mrE8ppaQiJW5hMB2JYgDDVW0GI/GHI2wfY6SzyavuKPv6dPMcCCX8LMYvaK3AAP73c0WhY3LM8bWCLAM5ZzH/9NnAjjVrgyVGxB2tkBYXpzw5uENSfcqCzzObnYPYfQVnp/IlDoSDznBrMpg57ixA+u4S3dnZXH6sTBbLYAVp9JDMLSus4ckV1Btp7friJFGomBzt4F6YiMpiH0CQEO1dU2460mL3RQIh7xVCuNKPZKTrT3j1TQoq8IJAtbwJ8RnA3gJ6jLiJJUb/AdXroV0mzEEznboLYAA="
-              },
-              {
-                "src": "media/alanis-jantar/look-07",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBQCdASoYACsAPuViok2pJiMiMA1RIByJZgC7M6GGUD1OOFZxqtT/2dw+tD2YzQEgAP7vn/9kLYM72DnZgo+2EsG2dwrRSKQOKOj5zWCZeFtz4GOzyjgC59BJmkMNrN4HHzCMNNi6sqhIl39oim+lk6sBwCJqMO2Kx5cGzS4T6A10NnvToxlR+HTPunZ8zFEqN9JEzGrQppqCAAA="
-              },
-              {
-                "src": "media/alanis-jantar/look-08",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASoYACsAPu1iqk8ppSOiKrgN+TAdiUAYbPRGJUD4WLtbRD838leTlc/NaA5ELi1/zfniq6MggQAA/vQtNqk+N7IXwWTjnYQ37pIrcId8lnr11LGjdyv8Cwa9bAbeHJJhlpJYSh6OCLR6a87iTPHX+2Rqiu74u7YW/4LqZTCsccq+q1/a7iEw8oG4cT5Y4I2YA+WY9fMnnyuDf8VDRPNvodmCs0mcesTOdTJt5K19PsIG1SjipAR/+2R6skHm8QreGbPN05MpXKSejqeDuvMJ1Fn3MqzFd2GD2Pwykk7LPg1T9WLACIDYAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-09",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAADwBgCdASoYACsAPu1kpk6ppaMiMBVdUTAdiWYAtQlIh0EQhNNV3TzI6EAFQwR7wZpuvzbCJVybGVSqmVcrcQyAAP70KU4ZX59ndnvb1STbN3feD5vpTWOLplFzBl2/4WznvL4q45RtYkHIomfJw/0dVK/zODiQrI/ISv4/KpfeeNH4IzzRKh2gqN1aFSwtv4JT6QAOHXy7g0Q2QyrWWqzTrIwcIX4ISNgwRHrp4kxfhFjg5MqcYynXU3POWvOXLDcNe5DCt241X9jgbQ/7TOdbwgQZBEpyP5YbUcmD2uQ+CKevRkztaUBUx+vS2OgEvxZ7TkJ9392grI88fZVpqk75M+YeRRuMyo3vFDcDfYnrJrRAAAA="
-              },
-              {
-                "src": "media/alanis-jantar/look-10",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAwBgCdASoYACsAPu1urVIppiQipWsxMB2JQBkAsWkqafsjZ+RpuE4w6HDJlEpZIyQPWY0XdFn3jEzMAP76XrxOnOjiivjyjBzbz/GRE6BUpQ8UJ0uIFKm1pf6JryZqjBFoDO8fF9IMcKz6bnch8g4Gt7n2UsVz6ZZw5K9/9d5E5a8fmm/D2Rb3V25nCedc7fF6j0cl214/KaOfmvVrx9k2L8uLrz1iVKahMREigT2dwfH3EqOKEMQL6fnFXyivDh6igYNoFtdxcJfy0mVRbAljoDW+XiGYoj6AAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-11",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADQBQCdASoYACsAPu1mrE8ppaQiJW5hMB2JQBg9sAjEfTGrVP5QsyfvPKBiUpCf43EPTW05n98AAP73eBy4Xap3Zi7R1jZWMFgUNXGgnXl8uP9p9mfzUNLJzVzps7YYpWKBryo65p9M18JX1RAmbLXGMZrI4TxAflqjWfCIniukGcLXnfpMSZUmD2xIB8fPbis+gAPkNRd2Z2NkyrV+3S7Jp/31lYv3wrP/G8GxqGINYxgZ5w8M2KoHXhpSG+3snayJpk9GTwAAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-12",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAQBgCdASoYACsAPu1oq1AppaOiqrgMATAdiWIAw2dCxteN2EcKCrg60q25QF0roc1myClJQnW/LwAA/vbAW+0Dhf2mRBfc/8w6kpZdLNb9iZwcq8lV4SPDLlRCHxfQbRKZY3f08T01rmTAkeSIE0GJ+7EaSJbMKY+3PjiRJvpnmUiwexbGOlph9T0xQhSpHbXD124Zk6CI73+a3Gc7Vp4QW8RnA0PSb4bwdGEQURNmRCkP0WApvPyLezXDtD2CcTQSt+4KOYY2CBlFxMaHxnL6QMAAAA=="
-              },
-              {
-                "src": "media/alanis-jantar/look-13",
-                "w": 1080,
-                "h": 1920,
-                "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASoYACsAPu1qq1AppiOipW5hMB2JZADE2ETb4yjKgE7cSZxhvr+AlPGx2c6gY5C6PyAuJ7cCMwAA/vdz9N84jSQ7k2Ykxyc2Js/hxqPaHjgELCKTtM2Czvb00e6N3OlpnS7rrN4j5hLevPkzC9z25Zpw0CZc6DLWz40sXBrL5Oa3oOg7GuAnGdTxkWOqWi5g49Ouh6BT98ueAHjc5FHWFXBFD7VjEOR1znnu6d8yjoXmfahzxmmNpPV90VSqX9YupytzeTr7n4FVpm5sebC6hWgdeKfT9zj7Qwg3reQziF9FGsMFdbwAAA=="
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "tipo": "videos",
-        "formato": "vertical",
-        "titulo": "Assista aos looks",
+        "tipo": "takes",
         "itens": [
           {
-            "rotulo": "02",
-            "titulo": "Os looks",
-            "url": "media/alanis-jantar/looks.mp4",
+            "src": "media/alanis-jantar/lustre",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4IDYBAABwBwCdASoYACsAPu1or1KppSQiqrgIATAdiWIAtOwIEeB7e7S1m+wex9NIomLAHC22ScjZe+WFZq+/moye4MX12K9JAAD++b0SH/B0BMH6ecP5/aPEG3vWlp5j9hm7826007WzE5tZ+bWSVLWK7f8W8G8X+QvTINtMegWLI8AZK9O23C907lTdRmc+QENaRmMga8Rdx2gEhjHXJK7wPgu57p46rUyF1p9TUgE5tus2W+GHeytJIazwocor+fGhsrrlszXuTv7G62ZUPV1733MUf2Ds5jrLPgHT5+UOg1hKwGKx4JZORcXVUWAStiQEyBf1HmLZEIEjFRyXtVd7/xV8P41Jsyr+OszX7a0rJn7k+lUAnryQDoCdCsFDUcB6vEdOCGqpgz1t72uRXcF1QMZHg702AAAA",
+            "forma": "t"
+          },
+          {
+            "src": "media/alanis-jantar/mesa-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRoIBAABXRUJQVlA4IHYBAAAwCACdASoYACsAPu1cqE4ppKOiMBqqqTAdiWoAnTKDO+LJNz4Q3PRgzjiKIwO0VqVxo7bFWP3CRSOlgE9C4laugRYobTI9LvJkAAD+0OZQIGiPMSWVWpUhR28A+JmoYZwdMxA9wdUuy80o7TDosJk0bb3X/MaatPZhgdgRpS0J8ov2Ov18FkKAoTK5Z6MGDDwJbqnd056aArwEoj955n/zVNKVqoIFEXriI42i+Wi91l6E/o1tuFToQCZAQfoFkg/BlMvkFBYNVaADdCALbD64yUWJpkkDp6jb2MZdYNtW2aX+f0dSESrE/ZWsWuaGuV2Tp2+CvUWRMpG4zyr1bzMvsOC5cSpHPb0BZGzni4aKWl8Bz4dQsBgU6TENh62BtNjLwZFkjVPWnHkvoo+bHFwjjL5meMSUepNYGrgeDmjnnTpmPnxuBE0RaQu8S7cJ92WvnoKueaM4zkDGTck2TZuS0Pe+oMfkVoiHoBwqvHBxUGGlHV3QAA==",
+            "forma": "w"
+          },
+          {
+            "src": "media/alanis-jantar/menu",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAAAQBwCdASoYACsAPu1kq08ppSOiMBVaqTAdiWgAtSGNvmAQhyuR+1fZurXKhEfMjwEM7uQxKcLh/sHxuta+HOYbAAD+94GyamaSnVRiiTHZyEqknSgeB9jUm/rWvGFnuk+w3O2V6C/L8BluhsrEuP+4DGVF2RwVzKwSIsmvqrP3IFgApvduWP5CzVG78J1NBNSHh9TdI8OeuiDvI9KVrkiw8b2jSEcMaeMMWuCkt9ESW4qjXgDlR8L5bXDds2R/smT13uvHsU4EfHaOjF30DZvkRS06e+hrdCJ8znEV+lTuDPsuLNvnXsHRuJSitept3vNmwBgPtaoLPUWBruL1ExUwAHnuVQAA",
+            "forma": "s"
+          },
+          {
+            "src": "media/alanis-jantar/convidada-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAACQBwCdASoYACsAPt1ap02opSOiMA1REBuJaACdM1j200otvf8IDDDAccAjH0MwuyO92va3sYbAhDtG2IPzINwzTAGvVmQA/hSesTZkbP8oGP5r26piYKPBBANRaB6jPoz9eHndsWPzoZ2stxkL+cr9WMxnWLtBFB4d+OeNQHnUes1q3//MwrOgDrV7CmuYY8N5vvWI/7d+UpdyM0Ydv513ZvCiaLr5xzwMfo79LR7kOVDmlU2Anp9k+y+dbMmblyNlfZdGI1cSk1YQvHmYHaR0Wp1SyjsQgGwtrOo0a0NmBSrLE5xWKbVoeZd3O8WG5K1sp3xdGMXitl+doiqCoBkvcXvggvwzlVWxwLZWzSFgdf1kqZqmcGoO3GJ8DfNIXQYINAO4kgAAAA==",
+            "forma": "s"
+          },
+          {
+            "src": "media/alanis-jantar/convidadas",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAACwBwCdASoYACsAPu1wrlMppiQipWmZMB2JYgC7MwN9etAXTkEgSzeiuqEG4kYrPVN7yce0RbiGeucv5SApfBK0Z2rk33EgAP73lfhd0bduso8a8I7AdGdAAuefhchn+WoM8sNyCZo9vshPBJ24mti+IWZT7TNWpp+FqnTHWKS3oWerdH5yJebr+597cUgLY3Siu3lQ4ppS28r0uRzFOKL65cBmcB4Bl+D/UYUeb8FWqggNZZtbWc9WBx2EtUMGz3IyCwru/XVDKRO5ztQkd+Xr/fExqMPjyB2rD7iS3chBuRMhYpOzDE4CCwBMCru09AdNzmp211DM6C/ylyj3i/NzZ+jjTtaB9rkGr81G1+7n0sMhkBfdOXddweg+Rc3S7PTraWH5M1WNyI7AGSVDPktj0U7vR9GCclz3WojSmcK4M7UQLfwoiXMQohEoljUjQAAAAA==",
+            "forma": "m"
+          },
+          {
+            "src": "media/alanis-jantar/convidada-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABQBwCdASoYACsAPu1uq1GppiOipWzJMB2JbACdM4PB+PiJspJjDzkKi2z3mF7yc5By8ASxpDXKQL6VK5tJ60tjc2tAAP7m+XK1b00+L507VJbtcMcKnvzkHjR7BDb1nsS8jFCzk+5+mv4W6uxZjrfW9pKDQ1BgwqwpGZndzi9By58aCFwUoSbx72n2DDNO43btDGAx0vzrosNf5wPP0DV8tl/Xw1sgAdpC+GGJknjQu5cJgTOLW4SLPXAlsD+0G8sKplEs+BiFOtZPm7ekyQh3dP9nrHrJlwg5Dp7g6MnNkNfOM+TKxS4Io3C8SNe/iQcs+r630Jj356tnRxFIKQFYXgpOLGmlNvRkKAjIkcUcR6L8+JmdCwAd5teuXWIZfhxE/+SxSgQcMoAxDXYAAA==",
+            "forma": "m"
+          },
+          {
+            "src": "media/alanis-jantar/salao",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAACwBwCdASoYACsAPu1or1CppaQiqrgKATAdiWQArAMdvRM0wbQYyn/Jjzvtycgw+3rpnK489sFFJrYosEydwY9CZ7EnmVoAAP71k5lKWb1CiLHS9SRuHL8LE++C036UyajzntfLLzUVN4/T+wLZllKsjR3uPRJU1m2LWn+TBTUJOFxC5hXNzn3cb7fk7EMMfmrtKcS+damynBr5ua/+hqpxJI6Zae3jt6XnqOz3d1LWqakOXOMkHr6C4dGRDgmV90HKbbghug/LM0Dp5yUnyoPx7S2VHDZ2pd8nqrJIiMSkIAFKF96h4dZ7qE9Y3sQINWaUbJ9iDzmpL1JQswBcjWXyWu0uUMgXqwKJlNrSgQaT4Fa685HaocbY2LQsPURZwIOIK5mVwpH4yfyAYGLcOyOV26Ln6/nSaTEESRikagJSLxqB9/uD+V7nMAA=",
+            "forma": "p"
+          },
+          {
+            "src": "media/alanis-jantar/bar-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAAAwBwCdASoYACsAPu1sq1EppaOiqrgKATAdiWgAtvrPP9jjoEc4SnaPq8SYads6h6/cKsfS1Hb5SyFUMXRO+0+sDAAA/vnWpLtGBNUPAlWFTMeUBqOHB8mpGvYFVcAwEshsuRS+i+W+Hl7xdsWitR7nw07vTXSerBPky+5HD+3IRiAqovXKL1DASwbK0aLahNNGr2ZTwzeIqk+9cP+R2KsrBRP1spamx0C/lp2yOZtXzMefefRt6Y0k0sh1B3QgsWIxmNcStYAm72WMCLshfbreDtxTOF4FJh1++CqsM8o6w7pQnjzXT79K4FKBCFHC7BSyYpN7tWnP1rg3mJW/W/4MxTI7RlRaI86eOqccDDkwHMNiZ3KwALkjkuyZ+sRS4Aui3/QuNwIAtwFHzk4tgZM7Ssn1yYAkclrC+rUwxBh5pCpCCS74OmuUfGY4ph4MOfvQqeRG555Q5gAA",
+            "forma": "t"
+          },
+          {
+            "src": "media/alanis-jantar/drink",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAACQBgCdASoYACsAPu1ysVOppqQipWgBMB2JZACdMoR9SCQBBcn/EaUAIHc/gwKXcm6/6O/8IZD2iRgXx3MAAMo6LYh2Bku2+BUOrqkCRmWecbatdS0JUqWInn9QTLXLrqLumYfVeYwdu6X+MPR5hLQ5fFtCAvQv2/0kK7hLk+xNCrVaInXgGhGyjCfLm/xI8YyJQYEF9Beu58RT9MipUFrWjYfNZBRef5LF/jykdna0vKbB6KMLSIkjidld7juRsgAn9iAS3Lv/jeMPdyYyk+Mo1WlpsliMTcZ3Ehd1XTzNmmAOE+ItGmLf3DDsJtVGnNbz9d78LpH1xZHMiJ+FqMc+5peGRic+CtAbl1tnFbWT2r/wAAA=",
+            "forma": "t"
+          },
+          {
+            "src": "media/alanis-jantar/fala",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACwBgCdASoYACsAPu1qqE4ppqOiMBVaqTAdiWgAsQ1lHAAD7+kkEKH0lLf7QMZ1+wUcnlyxeU1+QMR7on3QAAD+7Q5UZ1UeHE6IsOHUMXfjj66GeuIHY69RQt1YmkrBo9e3UJaVn1h0HMpkdZyA7F2nFWmowYjXlw4/p5dwUflm5p4xwCZgZVvOI2w95ZYx6bBYpLscU5Wlg/+BX6NkKTJb9DCduJeAOumcCmXbRRFrnYL/EZHqp3GB3JgE6uVA5I4aET5Wi+YaoeJLacqFJs/0Qo9TNDY4Epxknc+nOOlcmfoIHdU7ZhofnuuffL/aWXWmC+0t1mgO/bNXyPaWeRrXdyizoWDDeAiWL6sJ1Ds7p6HNz45AAA==",
+            "forma": "t"
+          },
+          {
+            "video": "media/alanis-jantar/looks.mp4",
             "poster": {
               "src": "media/alanis-jantar/look-08",
               "w": 1080,
               "h": 1920,
               "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASoYACsAPu1iqk8ppSOiKrgN+TAdiUAYbPRGJUD4WLtbRD838leTlc/NaA5ELi1/zfniq6MggQAA/vQtNqk+N7IXwWTjnYQ37pIrcId8lnr11LGjdyv8Cwa9bAbeHJJhlpJYSh6OCLR6a87iTPHX+2Rqiu74u7YW/4LqZTCsccq+q1/a7iEw8oG4cT5Y4I2YA+WY9fMnnyuDf8VDRPNvodmCs0mcesTOdTJt5K19PsIG1SjipAR/+2R6skHm8QreGbPN05MpXKSejqeDuvMJ1Fn3MqzFd2GD2Pwykk7LPg1T9WLACIDYAA=="
-            }
+            },
+            "forma": "t"
+          },
+          {
+            "src": "media/alanis-jantar/mesa-1",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRogBAABXRUJQVlA4IHwBAABQCACdASoYACsAPu1qp08ppiMiKqwBMB2JZACdISJ7ZS/6l0FAjzEjWtJJavlvfcv5A+ADwuJ89wQBu4k+MBeVziNzd8Q+2NnyxWAA/u9SDXgZ1JBgoRqiUkm2zlN0U1YECHr+Q403YOBH0lSeAahm3VD+6y0EBy6ExXxXEAgwERwRiigI75KZVFZ4dzqd/sXIwtWGlktYmBQj4wQXdKBSjmTruSIhuFZfASojFYEO/n7p4HPY2S9fvmApCSF4nZC+cZxdkAaG1ID5ZyZY65g2CF+AtuW9Sa3Kggy58GlJqzwaWTr8XSionvcqkqWCwKpezIYxwgyby0zrSfTzDhrt1FqIZujPdQK8mPHwBnBGd4sBafxZek7lBRcrmpNpR5wvMrRTfeOV80F41x7JXap6/YOd4Kg+270CY/23OT5kP4/ggBPEDtCq9M3ttMm0p1QmnHTd9exgGJ195LGwg4qEgxZKYWaLEMG5jOR6Bon64TihEY17k6BW8AAAAA==",
+            "forma": "w"
+          },
+          {
+            "src": "media/alanis-jantar/bar-2",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4IFwBAACwBwCdASoYACsAPu1ssFIppaSiqrgIATAdiWwAv2ucw9gCiJKColA/2WzGPkdPr5TqDZb7JQZQOt8dPWWvpArk4ojr+q4AAP751dFLsXAtNRjkpERbhIyc7Aya4XB03E1IePJcfk+/4KrRc0QBXJQD6BCctR+J0QuXVg2MJc1Q5ACq3k45dfoecVHidWX6Z55QopJE7ZXCpVN1grt+o+yndhYxoPbsKFLsqbunYa0N7axh12Thj/KMTwpYW2B8YcnyCz5aikYlcKX80/ZAPsMeNtwhhL0SO+qkeUCBLtexIocs4LRdS6TqzcCSsej2dBTnC/HtkWq+T3dSuDSVJdWGAqrg03JGrN8k2Sl+0pAqfVA1Y1CPt1+bOPSFc9l3O3DsZOGHLrDH5XDTSuN7sywCtVQJTrI8oOOK9Xf1I/pQj15SaPoXjnVHeaBwJZBBJ2SUMYbwj9jIeNxCAAA=",
+            "forma": "s"
+          },
+          {
+            "src": "media/alanis-jantar/chef",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAAAQCACdASoYACsAPu1srFEppaQipWzJMB2JaACdMoR+KI2+PzOHo/qDd+JrTY8YfUBjsjQX8lG43VkSsrfJKX6pHIAz678ovMGAAP7SJrEh6joljkwt/4F5Mtj1B7uQJnp95wuu8vXXdilzFPONDGkanwbqe6Nb0nlPrN/nqgXW49poOWHEh0GHqAFZBWft7n376yOOOmRGy1GpUbgNe7bDu6pAG4N+5XhCJ47M6ZZ2/ImojEEwId0bnI3+uvL/9/RX9uXZ4DICyAS5hIA6zakZBxexKsPy3ulvOfY3lesq43nXzwzSWL/lrI3FOuWspiOz1NtQhZZM4jsHGRabI8pgO1dnzNiGHGTM31KhDf+5nDCWG8BSXkDcnM7lh9ixoXV/c96IdBtlqYG7Rm/fcr9USeIAZ4Qf9SZQWBDUnzCekAAA",
+            "forma": "s"
+          },
+          {
+            "src": "media/alanis-jantar/pratos",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAADwCACdASoYACsAPu1qrVCppaQiqqgBMB2JZgCxHsHCvvOZ4DnzFLaKBdobWC0CFMCKMnEWvkGCNwDzjZhkPWr3MwTTI+Ja1TsUOg1kfl7ouAD+rFffEMh5/YzDwL3yWoz/j+HC2HtzaOzh8yUiKOijdOs/TaLsTOu2m1od2IwU3WASjt/fkz4nZEcOfrFsvTnn/yFHo+cw8A0Lu4if8FuI62BYbUjxZhO3q6sJ0jAOO30kscPK0WLlnJj+W63TwkqasEbgE7NBmPxkhW3SGO4IbeCEWHVg2jHxUQuB/AoKdHUSfNDIWoKkIRNqJ6ESrca1fDLge7Xs3qcYgOKND2pkrKi0l2E4sqpQ+n3HEPRrdFL/67k2OywjeT3lbQ1ejHW63wXg0XgpZPQva2rQ8o8DmadzFnClE4Wa7tG4aJpPtEQp/uKcUbwqWGyOCtdJdbLWbxi2O8MLC0ot9NpfIOhj9SE33ggpD9ZZ5cFlPrAl8/1S/J+skU/serm0puPxC4DMjFJWc5M6pVJ/qgSszshaCOyc+988Lv7Gd6ToNUP2BFRG0roDf285Z724a61HgAA=",
+            "forma": "m"
+          },
+          {
+            "src": "media/alanis-jantar/servico",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAAAwCACdASoYACsAPu1oqE8ppiOiKrgN+TAdiWwAo/vCqjsTwwUvG3c0FAJ+2nplkVA2yujtVLfdJwW4aqfAQp50jRN8tutT5rStAAD+8hTVLqLFlPbaaBl0VJiharNR+nJZ6uFK/UsqiIU5B1Z6c0EjU9O7dQ1n7Tz8YIgIxwoFpcst1x8iU+0rh7046V2NWYrivyf6V34d4i9Kvvy1l6GsUt6lQIt+UUWS8Ex0fZvnQs988GQpsu6d8Tkwcf/nz5Je8g24y78JNfXea15UwTUp921B32hJu0HdvHj/O6ZcTJIaMKkD63tXB9SF0FzwCB23/792WFlbuFcn0dyhklMDLpazy2HMtx7w6lQ4uvlsCMKhlxDCijlG62qsewzGuVhBfGsmpe2Wzahkyy1468KDbAMr3Cp6KBhK9YFGhacNgHL13EZGbARRMgQO83sgAAA=",
+            "forma": "m"
+          },
+          {
+            "src": "media/alanis-jantar/detalhe-prato",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACQBQCdASoYACsAPuVYp02pJKOiNVgMASAciWQAtulXAfjN4jGleG3smFvhTyCVmlURnppdAAD+9W9r65NuKmhlAxgZ8b9+rbZ9BimIgtXuQbdPEO2aDhm3NIIMGada6GAIexuXrXjlCyig6C5ert0OngvTuot+Z2xW6Q7RJVUemXCT7ueWeePWFVOCfHP0636NVYAzfiKNcpMdbfXW0/SKmTSScHit+CB+HR/WCdO8lRMd0mlAc1bD88l37UssOHkGxzHyVLQOdnBcMRPcciiJwg4Vmdl5emC58Is5HtlUglAA",
+            "forma": "p"
+          },
+          {
+            "src": "media/alanis-jantar/convidada-3",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAAAQBwCdASoYACsAPuFeo02opSMiNVv4ARAcCWoAry09OswGZxHX1JLk3WBPoKxXGrlORLaN3CHD2I0lr0sL2UB34AD+zO2Ogya1YONIIhs0a9KQomcwGF/JZL5q/G14KDh++3xvTz7TX19Vtd8VxTaNWF6+LrRwGh1gAojuvpBf+xBt44c7NcXSrUxvHEnnjwTnBmzPTDBKYyuoojFHVAmuj4pcIK/Cq79OxQTs/VKflfq0JX9xyBqTmTGL5EXMHyJGgvus2u68S3dE3FxLTp6j8x7gv8lB/HyFr30qq6B1uJMwgvbHEBsZQNz635Lj0Y7ApwsDa/kV1IJRtBQI6VEMxVafbdFMKCfoIyD+cOaS8tod5JQNKrMYHDnKdBJ5IbJ6R4iLgAA=",
+            "forma": "m"
+          },
+          {
+            "src": "media/alanis-jantar/brinde",
+            "w": 1080,
+            "h": 1920,
+            "lqip": "data:image/webp;base64,UklGRpIBAABXRUJQVlA4IIYBAACQBwCdASoYACsAPu1irFAppSQiqrgMATAdiWYAnTMYJcMZTuy+lv+L6WT6xQZlHZ+cUgApcdnzQJILg3aZ59yB1Y5kiAAA/tztToSy+8cSGZvGfA0Z+RpL/bYPF++5hVYc7b1wkZc1wTa+Fl821Xnpxb7Q2SdMp65LRVcAUWBjyh7y/z/dpSpxKyh1Bz7uKqZnzaUgd/oZfjjh9Gb5nWLEacztofqLb+3RfI44Pf03w+mRsg/DjON8r6fgSTRi2LXtctPzr7+ACkI4GtBCj42eVlm/LmiQCApTzVONeck/9kNHFZfZ+LPygoVXHxUsQmLC9rqpGvfvYm5ElZOKIrNfqVTWscxl+Y4H1VsRqd74PSfgagIEMow97cxFUKWmgOc1G5W2KCsz6qvqdflTjygD3d/dUN67GqLO8SPnIQGodRtj2FW/sqMCAOaiEAv9T5m2BesAQElLoV1zBKFizeryrW1W5AfZbx+MFCj/uT6BUpWyJUbFWouJf7C7cCkiJFchewCIWAA=",
+            "forma": "m"
           }
         ]
       }

@@ -275,3 +275,28 @@ video{background:#000}
 
 footer span,.ee{cursor:default}
 .ee{user-select:none}
+
+/* ===== Galeria de takes ===== */
+.takes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(44px,7vw,130px);grid-auto-flow:row dense;gap:10px}
+.take{position:relative;margin:0;overflow:hidden;background:#0a0a0a}
+.take .media{position:absolute;inset:0;height:auto}
+.take .media>img{object-position:var(--foco,50% 38%);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.take:hover .media>img{transform:scale(1.03)}
+.take.t{grid-column:span 2;grid-row:span 6}
+.take.w{grid-column:span 4;grid-row:span 3}
+.take.s{grid-column:span 2;grid-row:span 3}
+.take.m{grid-column:span 3;grid-row:span 5}
+.take.p{grid-column:span 6;grid-row:span 5}
+.take-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+@media(max-width:700px){
+  .takes{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:22vw;gap:6px}
+  .take.t{grid-column:span 1;grid-row:span 4}
+  .take.w{grid-column:span 2;grid-row:span 2}
+  .take.s{grid-column:span 1;grid-row:span 2}
+  .take.m{grid-column:span 1;grid-row:span 3}
+  .take.p{grid-column:span 2;grid-row:span 3}
+}
+/* cabeçalho no celular: fundo sólido pra o conteúdo não passar por baixo do menu */
+@media(max-width:760px){
+  .top{background:#000;padding-top:14px;padding-bottom:12px;box-shadow:0 14px 18px -6px #000}
+}
